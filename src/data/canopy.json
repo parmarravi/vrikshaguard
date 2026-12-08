@@ -1,0 +1,4360 @@
+{
+  "generatedAt": "2026-12-08",
+  "methodology": {
+    "canopySource": "ESA WorldCover 10m v200 (2021), Tree cover (10) + Mangroves (95) over land pixels",
+    "trendSource": "Sentinel-2 L2A (Element84 Earth Search COGs), cloud-masked post-monsoon NDVI >= 0.45 delta"
+  },
+  "cities": {
+    "mumbai": {
+      "worldCoverTile": "N18E072",
+      "worldCoverYear": 2021,
+      "baselineDate": "2017-11-04",
+      "latestDate": "2026-11-04",
+      "baselineScenes": [
+        "S2B_43QBB_20171104_0_L2A"
+      ],
+      "latestScenes": [
+        "S2A_43QBB_20261104_0_L2A"
+      ]
+    },
+    "pune": {
+      "worldCoverTile": "N18E072",
+      "worldCoverYear": 2021,
+      "baselineDate": "2017-12-26",
+      "latestDate": "2025-12-29",
+      "baselineScenes": [
+        "S2A_43QCA_20171226_0_L2A"
+      ],
+      "latestScenes": [
+        "S2B_43QCA_20251229_0_L2A"
+      ]
+    },
+    "delhi": {
+      "worldCoverTile": "N27E075",
+      "worldCoverYear": 2021,
+      "baselineDate": "2017-10-07",
+      "latestDate": "2026-10-05",
+      "baselineScenes": [
+        "S2A_43RFM_20171007_0_L2A",
+        "S2A_43RGN_20171007_0_L2A",
+        "S2B_43RGM_20171201_0_L2A"
+      ],
+      "latestScenes": [
+        "S2B_43RFM_20261005_0_L2A",
+        "S2B_43RGM_20261005_0_L2A"
+      ]
+    },
+    "bengaluru": {
+      "worldCoverTile": "N12E075",
+      "worldCoverYear": 2021,
+      "baselineDate": "2017-12-20",
+      "latestDate": "2025-12-13",
+      "baselineScenes": [
+        "S2A_43PGQ_20171220_0_L2A"
+      ],
+      "latestScenes": [
+        "S2B_43PGQ_20251213_0_L2A"
+      ]
+    }
+  },
+  "wards": {
+    "mumbai:a": {
+      "canopyPct": 22.3,
+      "canopyChange10y": -1.8,
+      "treeHa": 209.5,
+      "ndviVegBaselinePct": 31.5,
+      "ndviVegLatestPct": 29.7
+    },
+    "mumbai:b": {
+      "canopyPct": 6.6,
+      "canopyChange10y": 2.8,
+      "treeHa": 17.0,
+      "ndviVegBaselinePct": 6.3,
+      "ndviVegLatestPct": 9.1
+    },
+    "mumbai:c": {
+      "canopyPct": 4.6,
+      "canopyChange10y": 1.3,
+      "treeHa": 8.8,
+      "ndviVegBaselinePct": 5.7,
+      "ndviVegLatestPct": 7.0
+    },
+    "mumbai:d": {
+      "canopyPct": 25.7,
+      "canopyChange10y": -0.5,
+      "treeHa": 199.8,
+      "ndviVegBaselinePct": 26.3,
+      "ndviVegLatestPct": 25.9
+    },
+    "mumbai:e": {
+      "canopyPct": 19.3,
+      "canopyChange10y": 5.0,
+      "treeHa": 138.9,
+      "ndviVegBaselinePct": 17.1,
+      "ndviVegLatestPct": 22.1
+    },
+    "mumbai:f-s": {
+      "canopyPct": 26.3,
+      "canopyChange10y": 8.0,
+      "treeHa": 254.8,
+      "ndviVegBaselinePct": 26.2,
+      "ndviVegLatestPct": 34.2
+    },
+    "mumbai:g-s": {
+      "canopyPct": 22.1,
+      "canopyChange10y": 1.2,
+      "treeHa": 186.5,
+      "ndviVegBaselinePct": 22.1,
+      "ndviVegLatestPct": 23.3
+    },
+    "mumbai:f-n": {
+      "canopyPct": 30.0,
+      "canopyChange10y": 2.2,
+      "treeHa": 354.2,
+      "ndviVegBaselinePct": 29.8,
+      "ndviVegLatestPct": 32.0
+    },
+    "mumbai:g-n": {
+      "canopyPct": 22.0,
+      "canopyChange10y": 0.6,
+      "treeHa": 186.9,
+      "ndviVegBaselinePct": 20.0,
+      "ndviVegLatestPct": 20.6
+    },
+    "mumbai:n": {
+      "canopyPct": 56.8,
+      "canopyChange10y": 2.9,
+      "treeHa": 1385.9,
+      "ndviVegBaselinePct": 56.8,
+      "ndviVegLatestPct": 59.7
+    },
+    "mumbai:r-c": {
+      "canopyPct": 72.8,
+      "canopyChange10y": -2.0,
+      "treeHa": 3324.2,
+      "ndviVegBaselinePct": 72.7,
+      "ndviVegLatestPct": 70.7
+    },
+    "mumbai:s": {
+      "canopyPct": 52.2,
+      "canopyChange10y": -1.3,
+      "treeHa": 1481.3,
+      "ndviVegBaselinePct": 55.5,
+      "ndviVegLatestPct": 54.2
+    },
+    "mumbai:t": {
+      "canopyPct": 76.8,
+      "canopyChange10y": -2.5,
+      "treeHa": 2730.6,
+      "ndviVegBaselinePct": 77.3,
+      "ndviVegLatestPct": 74.8
+    },
+    "mumbai:k-w": {
+      "canopyPct": 30.4,
+      "canopyChange10y": 1.7,
+      "treeHa": 706.5,
+      "ndviVegBaselinePct": 34.8,
+      "ndviVegLatestPct": 36.6
+    },
+    "mumbai:r-n": {
+      "canopyPct": 60.3,
+      "canopyChange10y": -1.8,
+      "treeHa": 830.0,
+      "ndviVegBaselinePct": 56.8,
+      "ndviVegLatestPct": 55.0
+    },
+    "mumbai:m-e": {
+      "canopyPct": 54.0,
+      "canopyChange10y": 1.0,
+      "treeHa": 1713.1,
+      "ndviVegBaselinePct": 54.4,
+      "ndviVegLatestPct": 55.4
+    },
+    "mumbai:m-w": {
+      "canopyPct": 36.0,
+      "canopyChange10y": 1.8,
+      "treeHa": 594.8,
+      "ndviVegBaselinePct": 35.8,
+      "ndviVegLatestPct": 37.6
+    },
+    "mumbai:h-e": {
+      "canopyPct": 23.3,
+      "canopyChange10y": 3.2,
+      "treeHa": 270.0,
+      "ndviVegBaselinePct": 22.2,
+      "ndviVegLatestPct": 25.4
+    },
+    "mumbai:k-e": {
+      "canopyPct": 25.1,
+      "canopyChange10y": 3.7,
+      "treeHa": 598.6,
+      "ndviVegBaselinePct": 24.6,
+      "ndviVegLatestPct": 28.3
+    },
+    "mumbai:p-s": {
+      "canopyPct": 55.8,
+      "canopyChange10y": -2.6,
+      "treeHa": 1331.4,
+      "ndviVegBaselinePct": 57.6,
+      "ndviVegLatestPct": 55.0
+    },
+    "mumbai:p-n": {
+      "canopyPct": 55.8,
+      "canopyChange10y": -2.2,
+      "treeHa": 2394.3,
+      "ndviVegBaselinePct": 60.1,
+      "ndviVegLatestPct": 57.8
+    },
+    "mumbai:r-s": {
+      "canopyPct": 48.7,
+      "canopyChange10y": -0.3,
+      "treeHa": 884.2,
+      "ndviVegBaselinePct": 48.5,
+      "ndviVegLatestPct": 48.2
+    },
+    "mumbai:h-w": {
+      "canopyPct": 21.6,
+      "canopyChange10y": 2.8,
+      "treeHa": 191.2,
+      "ndviVegBaselinePct": 18.1,
+      "ndviVegLatestPct": 20.9
+    },
+    "mumbai:l": {
+      "canopyPct": 21.4,
+      "canopyChange10y": 4.8,
+      "treeHa": 328.8,
+      "ndviVegBaselinePct": 17.3,
+      "ndviVegLatestPct": 22.2
+    },
+    "pune:p1": {
+      "canopyPct": 13.3,
+      "canopyChange10y": 6.5,
+      "treeHa": 171.3,
+      "ndviVegBaselinePct": 12.3,
+      "ndviVegLatestPct": 18.7
+    },
+    "pune:p2": {
+      "canopyPct": 13.9,
+      "canopyChange10y": 5.8,
+      "treeHa": 82.9,
+      "ndviVegBaselinePct": 10.9,
+      "ndviVegLatestPct": 16.6
+    },
+    "pune:p3": {
+      "canopyPct": 4.8,
+      "canopyChange10y": 3.6,
+      "treeHa": 153.1,
+      "ndviVegBaselinePct": 6.2,
+      "ndviVegLatestPct": 9.9
+    },
+    "pune:p4": {
+      "canopyPct": 4.1,
+      "canopyChange10y": 4.9,
+      "treeHa": 144.1,
+      "ndviVegBaselinePct": 6.1,
+      "ndviVegLatestPct": 11.0
+    },
+    "pune:p5": {
+      "canopyPct": 9.5,
+      "canopyChange10y": 2.2,
+      "treeHa": 38.2,
+      "ndviVegBaselinePct": 4.6,
+      "ndviVegLatestPct": 6.8
+    },
+    "pune:p6": {
+      "canopyPct": 22.9,
+      "canopyChange10y": 0.7,
+      "treeHa": 74.6,
+      "ndviVegBaselinePct": 13.1,
+      "ndviVegLatestPct": 13.8
+    },
+    "pune:p7": {
+      "canopyPct": 33.6,
+      "canopyChange10y": 0.1,
+      "treeHa": 227.1,
+      "ndviVegBaselinePct": 23.0,
+      "ndviVegLatestPct": 23.1
+    },
+    "pune:p8": {
+      "canopyPct": 44.3,
+      "canopyChange10y": 8.2,
+      "treeHa": 178.6,
+      "ndviVegBaselinePct": 30.8,
+      "ndviVegLatestPct": 39.0
+    },
+    "pune:p9": {
+      "canopyPct": 13.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 14.8,
+      "ndviVegBaselinePct": 6.8,
+      "ndviVegLatestPct": 6.8
+    },
+    "pune:p10": {
+      "canopyPct": 41.5,
+      "canopyChange10y": 5.6,
+      "treeHa": 298.4,
+      "ndviVegBaselinePct": 23.5,
+      "ndviVegLatestPct": 29.1
+    },
+    "pune:p11": {
+      "canopyPct": 48.1,
+      "canopyChange10y": 9.1,
+      "treeHa": 343.2,
+      "ndviVegBaselinePct": 30.1,
+      "ndviVegLatestPct": 39.2
+    },
+    "pune:p12": {
+      "canopyPct": 29.2,
+      "canopyChange10y": 8.7,
+      "treeHa": 354.9,
+      "ndviVegBaselinePct": 16.0,
+      "ndviVegLatestPct": 24.8
+    },
+    "pune:p13": {
+      "canopyPct": 10.6,
+      "canopyChange10y": 8.7,
+      "treeHa": 220.5,
+      "ndviVegBaselinePct": 7.0,
+      "ndviVegLatestPct": 15.7
+    },
+    "pune:p14": {
+      "canopyPct": 31.3,
+      "canopyChange10y": 14.4,
+      "treeHa": 604.0,
+      "ndviVegBaselinePct": 16.9,
+      "ndviVegLatestPct": 31.4
+    },
+    "pune:p15": {
+      "canopyPct": 34.5,
+      "canopyChange10y": 9.4,
+      "treeHa": 161.2,
+      "ndviVegBaselinePct": 19.6,
+      "ndviVegLatestPct": 29.0
+    },
+    "pune:p16": {
+      "canopyPct": 42.9,
+      "canopyChange10y": 4.3,
+      "treeHa": 249.9,
+      "ndviVegBaselinePct": 25.2,
+      "ndviVegLatestPct": 29.5
+    },
+    "pune:p17": {
+      "canopyPct": 25.7,
+      "canopyChange10y": 3.5,
+      "treeHa": 57.9,
+      "ndviVegBaselinePct": 11.8,
+      "ndviVegLatestPct": 15.3
+    },
+    "pune:p18": {
+      "canopyPct": 12.1,
+      "canopyChange10y": 2.9,
+      "treeHa": 12.1,
+      "ndviVegBaselinePct": 1.8,
+      "ndviVegLatestPct": 4.6
+    },
+    "pune:p19": {
+      "canopyPct": 17.9,
+      "canopyChange10y": 1.6,
+      "treeHa": 18.4,
+      "ndviVegBaselinePct": 5.0,
+      "ndviVegLatestPct": 6.6
+    },
+    "pune:p20": {
+      "canopyPct": 41.5,
+      "canopyChange10y": -2.5,
+      "treeHa": 166.0,
+      "ndviVegBaselinePct": 22.3,
+      "ndviVegLatestPct": 19.8
+    },
+    "pune:p21": {
+      "canopyPct": 41.6,
+      "canopyChange10y": -0.4,
+      "treeHa": 343.8,
+      "ndviVegBaselinePct": 30.3,
+      "ndviVegLatestPct": 29.9
+    },
+    "pune:p22": {
+      "canopyPct": 10.7,
+      "canopyChange10y": 5.9,
+      "treeHa": 328.2,
+      "ndviVegBaselinePct": 24.0,
+      "ndviVegLatestPct": 29.9
+    },
+    "pune:p23": {
+      "canopyPct": 20.4,
+      "canopyChange10y": 6.2,
+      "treeHa": 147.5,
+      "ndviVegBaselinePct": 14.5,
+      "ndviVegLatestPct": 20.8
+    },
+    "pune:p24": {
+      "canopyPct": 21.9,
+      "canopyChange10y": 4.0,
+      "treeHa": 112.9,
+      "ndviVegBaselinePct": 11.6,
+      "ndviVegLatestPct": 15.6
+    },
+    "pune:p25": {
+      "canopyPct": 20.6,
+      "canopyChange10y": 6.0,
+      "treeHa": 38.7,
+      "ndviVegBaselinePct": 7.5,
+      "ndviVegLatestPct": 13.6
+    },
+    "pune:p26": {
+      "canopyPct": 39.1,
+      "canopyChange10y": 3.7,
+      "treeHa": 181.7,
+      "ndviVegBaselinePct": 23.8,
+      "ndviVegLatestPct": 27.5
+    },
+    "pune:p27": {
+      "canopyPct": 11.3,
+      "canopyChange10y": 1.7,
+      "treeHa": 10.1,
+      "ndviVegBaselinePct": 3.5,
+      "ndviVegLatestPct": 5.2
+    },
+    "pune:p29": {
+      "canopyPct": 17.2,
+      "canopyChange10y": 1.8,
+      "treeHa": 22.1,
+      "ndviVegBaselinePct": 6.0,
+      "ndviVegLatestPct": 7.8
+    },
+    "pune:p30": {
+      "canopyPct": 21.0,
+      "canopyChange10y": 10.4,
+      "treeHa": 65.4,
+      "ndviVegBaselinePct": 11.4,
+      "ndviVegLatestPct": 21.8
+    },
+    "pune:p31": {
+      "canopyPct": 17.4,
+      "canopyChange10y": 6.9,
+      "treeHa": 30.6,
+      "ndviVegBaselinePct": 8.0,
+      "ndviVegLatestPct": 15.0
+    },
+    "pune:p32": {
+      "canopyPct": 12.5,
+      "canopyChange10y": 13.0,
+      "treeHa": 56.7,
+      "ndviVegBaselinePct": 6.0,
+      "ndviVegLatestPct": 19.0
+    },
+    "pune:p33": {
+      "canopyPct": 33.0,
+      "canopyChange10y": 14.8,
+      "treeHa": 283.9,
+      "ndviVegBaselinePct": 14.4,
+      "ndviVegLatestPct": 29.2
+    },
+    "pune:p34": {
+      "canopyPct": 27.2,
+      "canopyChange10y": 6.2,
+      "treeHa": 728.3,
+      "ndviVegBaselinePct": 20.2,
+      "ndviVegLatestPct": 26.4
+    },
+    "pune:p35": {
+      "canopyPct": 15.2,
+      "canopyChange10y": 6.6,
+      "treeHa": 71.5,
+      "ndviVegBaselinePct": 7.2,
+      "ndviVegLatestPct": 13.8
+    },
+    "pune:p36": {
+      "canopyPct": 20.5,
+      "canopyChange10y": 4.5,
+      "treeHa": 51.8,
+      "ndviVegBaselinePct": 7.4,
+      "ndviVegLatestPct": 11.9
+    },
+    "pune:p37": {
+      "canopyPct": 27.3,
+      "canopyChange10y": 5.0,
+      "treeHa": 48.3,
+      "ndviVegBaselinePct": 14.1,
+      "ndviVegLatestPct": 19.1
+    },
+    "pune:p38": {
+      "canopyPct": 35.4,
+      "canopyChange10y": -0.0,
+      "treeHa": 96.6,
+      "ndviVegBaselinePct": 19.9,
+      "ndviVegLatestPct": 19.9
+    },
+    "pune:p39": {
+      "canopyPct": 22.7,
+      "canopyChange10y": -0.6,
+      "treeHa": 61.4,
+      "ndviVegBaselinePct": 11.8,
+      "ndviVegLatestPct": 11.1
+    },
+    "pune:p40": {
+      "canopyPct": 21.9,
+      "canopyChange10y": 2.2,
+      "treeHa": 108.8,
+      "ndviVegBaselinePct": 21.4,
+      "ndviVegLatestPct": 23.6
+    },
+    "pune:p41": {
+      "canopyPct": 5.6,
+      "canopyChange10y": 1.0,
+      "treeHa": 10.8,
+      "ndviVegBaselinePct": 1.7,
+      "ndviVegLatestPct": 2.8
+    },
+    "pune:p42": {
+      "canopyPct": 13.9,
+      "canopyChange10y": 2.8,
+      "treeHa": 110.8,
+      "ndviVegBaselinePct": 11.8,
+      "ndviVegLatestPct": 14.6
+    },
+    "pune:p43": {
+      "canopyPct": 31.8,
+      "canopyChange10y": -0.4,
+      "treeHa": 137.3,
+      "ndviVegBaselinePct": 22.9,
+      "ndviVegLatestPct": 22.5
+    },
+    "pune:p44": {
+      "canopyPct": 7.5,
+      "canopyChange10y": 3.8,
+      "treeHa": 26.0,
+      "ndviVegBaselinePct": 3.2,
+      "ndviVegLatestPct": 7.0
+    },
+    "pune:p45": {
+      "canopyPct": 6.5,
+      "canopyChange10y": 1.2,
+      "treeHa": 42.7,
+      "ndviVegBaselinePct": 7.2,
+      "ndviVegLatestPct": 8.4
+    },
+    "pune:p46": {
+      "canopyPct": 5.3,
+      "canopyChange10y": 5.5,
+      "treeHa": 235.5,
+      "ndviVegBaselinePct": 11.0,
+      "ndviVegLatestPct": 16.5
+    },
+    "pune:p47": {
+      "canopyPct": 6.2,
+      "canopyChange10y": -0.1,
+      "treeHa": 106.6,
+      "ndviVegBaselinePct": 7.8,
+      "ndviVegLatestPct": 7.7
+    },
+    "pune:p48": {
+      "canopyPct": 6.7,
+      "canopyChange10y": 2.2,
+      "treeHa": 9.7,
+      "ndviVegBaselinePct": 2.6,
+      "ndviVegLatestPct": 4.8
+    },
+    "pune:p49": {
+      "canopyPct": 19.2,
+      "canopyChange10y": -2.2,
+      "treeHa": 28.2,
+      "ndviVegBaselinePct": 10.8,
+      "ndviVegLatestPct": 8.6
+    },
+    "pune:p50": {
+      "canopyPct": 22.6,
+      "canopyChange10y": -2.5,
+      "treeHa": 65.3,
+      "ndviVegBaselinePct": 23.8,
+      "ndviVegLatestPct": 21.3
+    },
+    "pune:p51": {
+      "canopyPct": 29.4,
+      "canopyChange10y": -3.2,
+      "treeHa": 175.6,
+      "ndviVegBaselinePct": 36.4,
+      "ndviVegLatestPct": 33.1
+    },
+    "pune:p52": {
+      "canopyPct": 30.4,
+      "canopyChange10y": 3.1,
+      "treeHa": 190.6,
+      "ndviVegBaselinePct": 15.0,
+      "ndviVegLatestPct": 18.1
+    },
+    "pune:p53": {
+      "canopyPct": 25.9,
+      "canopyChange10y": 2.4,
+      "treeHa": 722.1,
+      "ndviVegBaselinePct": 34.1,
+      "ndviVegLatestPct": 36.5
+    },
+    "pune:p54": {
+      "canopyPct": 10.5,
+      "canopyChange10y": 5.4,
+      "treeHa": 270.8,
+      "ndviVegBaselinePct": 18.9,
+      "ndviVegLatestPct": 24.4
+    },
+    "pune:p55": {
+      "canopyPct": 8.7,
+      "canopyChange10y": 0.9,
+      "treeHa": 31.5,
+      "ndviVegBaselinePct": 4.5,
+      "ndviVegLatestPct": 5.5
+    },
+    "pune:p56": {
+      "canopyPct": 15.7,
+      "canopyChange10y": 0.3,
+      "treeHa": 32.2,
+      "ndviVegBaselinePct": 7.6,
+      "ndviVegLatestPct": 7.9
+    },
+    "pune:p57": {
+      "canopyPct": 10.7,
+      "canopyChange10y": 1.8,
+      "treeHa": 30.9,
+      "ndviVegBaselinePct": 4.0,
+      "ndviVegLatestPct": 5.8
+    },
+    "pune:p58": {
+      "canopyPct": 9.8,
+      "canopyChange10y": -3.0,
+      "treeHa": 199.9,
+      "ndviVegBaselinePct": 26.9,
+      "ndviVegLatestPct": 23.9
+    },
+    "pune:p28": {
+      "canopyPct": 5.2,
+      "canopyChange10y": 1.8,
+      "treeHa": 4.3,
+      "ndviVegBaselinePct": 0.9,
+      "ndviVegLatestPct": 2.7
+    },
+    "delhi:cant-1": {
+      "canopyPct": 36.4,
+      "canopyChange10y": 12.7,
+      "treeHa": 45.2,
+      "ndviVegBaselinePct": 50.8,
+      "ndviVegLatestPct": 63.4
+    },
+    "delhi:cant-2": {
+      "canopyPct": 57.0,
+      "canopyChange10y": -0.2,
+      "treeHa": 503.4,
+      "ndviVegBaselinePct": 67.5,
+      "ndviVegLatestPct": 67.3
+    },
+    "delhi:cant-4": {
+      "canopyPct": 49.0,
+      "canopyChange10y": -2.3,
+      "treeHa": 406.3,
+      "ndviVegBaselinePct": 65.3,
+      "ndviVegLatestPct": 63.0
+    },
+    "delhi:cant-5": {
+      "canopyPct": 26.3,
+      "canopyChange10y": -14.1,
+      "treeHa": 91.3,
+      "ndviVegBaselinePct": 63.6,
+      "ndviVegLatestPct": 49.5
+    },
+    "delhi:cant-6": {
+      "canopyPct": 15.3,
+      "canopyChange10y": -4.4,
+      "treeHa": 233.0,
+      "ndviVegBaselinePct": 48.5,
+      "ndviVegLatestPct": 44.1
+    },
+    "delhi:cant-7": {
+      "canopyPct": 22.3,
+      "canopyChange10y": 14.5,
+      "treeHa": 88.1,
+      "ndviVegBaselinePct": 51.9,
+      "ndviVegLatestPct": 66.4
+    },
+    "delhi:cant-8": {
+      "canopyPct": 46.3,
+      "canopyChange10y": 2.7,
+      "treeHa": 79.2,
+      "ndviVegBaselinePct": 62.9,
+      "ndviVegLatestPct": 65.6
+    },
+    "delhi:cant-3": {
+      "canopyPct": 63.0,
+      "canopyChange10y": 2.2,
+      "treeHa": 322.0,
+      "ndviVegBaselinePct": 72.8,
+      "ndviVegLatestPct": 75.0
+    },
+    "delhi:ndmc-1": {
+      "canopyPct": 44.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 169.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-2": {
+      "canopyPct": 24.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 43.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-3": {
+      "canopyPct": 80.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 726.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-4": {
+      "canopyPct": 42.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 184.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-5": {
+      "canopyPct": 64.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 516.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-7": {
+      "canopyPct": 34.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 96.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-8": {
+      "canopyPct": 46.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 49.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-9": {
+      "canopyPct": 51.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 570.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:ndmc-6": {
+      "canopyPct": 42.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 58.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:80": {
+      "canopyPct": 30.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 82.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:81": {
+      "canopyPct": 24.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 61.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:82": {
+      "canopyPct": 0.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:83": {
+      "canopyPct": 0.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:85": {
+      "canopyPct": 3.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:108": {
+      "canopyPct": 5.8,
+      "canopyChange10y": -0.6,
+      "treeHa": 8.1,
+      "ndviVegBaselinePct": 12.8,
+      "ndviVegLatestPct": 12.3
+    },
+    "delhi:109": {
+      "canopyPct": 19.8,
+      "canopyChange10y": 4.1,
+      "treeHa": 57.5,
+      "ndviVegBaselinePct": 30.0,
+      "ndviVegLatestPct": 34.1
+    },
+    "delhi:11": {
+      "canopyPct": 29.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 74.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:117": {
+      "canopyPct": 22.2,
+      "canopyChange10y": 4.4,
+      "treeHa": 49.8,
+      "ndviVegBaselinePct": 33.8,
+      "ndviVegLatestPct": 38.2
+    },
+    "delhi:118": {
+      "canopyPct": 22.6,
+      "canopyChange10y": 8.1,
+      "treeHa": 49.9,
+      "ndviVegBaselinePct": 39.9,
+      "ndviVegLatestPct": 47.9
+    },
+    "delhi:119": {
+      "canopyPct": 0.1,
+      "canopyChange10y": 0.1,
+      "treeHa": 0.1,
+      "ndviVegBaselinePct": 1.5,
+      "ndviVegLatestPct": 1.6
+    },
+    "delhi:120": {
+      "canopyPct": 0.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.8,
+      "ndviVegLatestPct": 0.9
+    },
+    "delhi:133": {
+      "canopyPct": 9.8,
+      "canopyChange10y": 2.0,
+      "treeHa": 756.9,
+      "ndviVegBaselinePct": 48.2,
+      "ndviVegLatestPct": 50.2
+    },
+    "delhi:134": {
+      "canopyPct": 10.2,
+      "canopyChange10y": -1.9,
+      "treeHa": 223.0,
+      "ndviVegBaselinePct": 31.0,
+      "ndviVegLatestPct": 29.1
+    },
+    "delhi:135": {
+      "canopyPct": 24.5,
+      "canopyChange10y": -0.3,
+      "treeHa": 236.6,
+      "ndviVegBaselinePct": 44.2,
+      "ndviVegLatestPct": 43.8
+    },
+    "delhi:140": {
+      "canopyPct": 4.8,
+      "canopyChange10y": 4.8,
+      "treeHa": 369.7,
+      "ndviVegBaselinePct": 22.6,
+      "ndviVegLatestPct": 27.5
+    },
+    "delhi:241": {
+      "canopyPct": 25.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 54.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:242": {
+      "canopyPct": 12.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 12.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:243": {
+      "canopyPct": 9.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:244": {
+      "canopyPct": 9.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 10.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:245": {
+      "canopyPct": 0.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:246": {
+      "canopyPct": 6.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:247": {
+      "canopyPct": 4.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 7.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:248": {
+      "canopyPct": 6.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:249": {
+      "canopyPct": 1.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:250": {
+      "canopyPct": 1.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:252": {
+      "canopyPct": 0.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:255": {
+      "canopyPct": 0.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:256": {
+      "canopyPct": 6.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 8.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:257": {
+      "canopyPct": 1.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:258": {
+      "canopyPct": 11.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 17.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:259": {
+      "canopyPct": 6.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 3.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:260": {
+      "canopyPct": 0.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:261": {
+      "canopyPct": 7.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 11.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:262": {
+      "canopyPct": 3.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:263": {
+      "canopyPct": 2.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:264": {
+      "canopyPct": 4.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 11.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:265": {
+      "canopyPct": 0.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:266": {
+      "canopyPct": 0.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:268": {
+      "canopyPct": 0.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:269": {
+      "canopyPct": 2.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:271": {
+      "canopyPct": 0.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:272": {
+      "canopyPct": 23.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 157.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:154": {
+      "canopyPct": 45.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 321.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:156": {
+      "canopyPct": 18.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 26.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:157": {
+      "canopyPct": 25.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 77.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:160": {
+      "canopyPct": 21.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 38.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:161": {
+      "canopyPct": 60.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 339.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:162": {
+      "canopyPct": 9.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 10.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:159": {
+      "canopyPct": 26.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 94.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:165": {
+      "canopyPct": 46.9,
+      "canopyChange10y": -0.1,
+      "treeHa": 274.4,
+      "ndviVegBaselinePct": 69.2,
+      "ndviVegLatestPct": 69.1
+    },
+    "delhi:166": {
+      "canopyPct": 38.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 46.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:168": {
+      "canopyPct": 44.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 145.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:171": {
+      "canopyPct": 71.6,
+      "canopyChange10y": -27.3,
+      "treeHa": 404.5,
+      "ndviVegBaselinePct": 54.5,
+      "ndviVegLatestPct": 27.3
+    },
+    "delhi:180": {
+      "canopyPct": 64.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 86.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:181": {
+      "canopyPct": 34.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 118.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:182": {
+      "canopyPct": 12.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:183": {
+      "canopyPct": 13.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 7.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:184": {
+      "canopyPct": 45.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 81.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:185": {
+      "canopyPct": 45.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 126.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:187": {
+      "canopyPct": 14.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 26.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:188": {
+      "canopyPct": 39.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 169.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:189": {
+      "canopyPct": 40.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 96.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:190": {
+      "canopyPct": 29.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 66.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:191": {
+      "canopyPct": 58.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 252.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:192": {
+      "canopyPct": 28.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 103.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:193": {
+      "canopyPct": 37.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 164.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:194": {
+      "canopyPct": 39.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 105.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:195": {
+      "canopyPct": 5.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:196": {
+      "canopyPct": 11.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 14.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:197": {
+      "canopyPct": 33.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 222.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:198": {
+      "canopyPct": 41.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 119.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:199": {
+      "canopyPct": 9.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 40.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:200": {
+      "canopyPct": 18.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 44.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:201": {
+      "canopyPct": 11.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 41.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:202": {
+      "canopyPct": 2.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 5.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:203": {
+      "canopyPct": 30.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 70.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:204": {
+      "canopyPct": 10.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 14.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:206": {
+      "canopyPct": 24.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 88.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:84": {
+      "canopyPct": 0.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:86": {
+      "canopyPct": 0.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:87": {
+      "canopyPct": 3.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:88": {
+      "canopyPct": 3.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:89": {
+      "canopyPct": 6.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:146": {
+      "canopyPct": 0.5,
+      "canopyChange10y": 1.1,
+      "treeHa": 0.4,
+      "ndviVegBaselinePct": 2.9,
+      "ndviVegLatestPct": 4.0
+    },
+    "delhi:150": {
+      "canopyPct": 44.0,
+      "canopyChange10y": -8.1,
+      "treeHa": 428.7,
+      "ndviVegBaselinePct": 46.7,
+      "ndviVegLatestPct": 38.6
+    },
+    "delhi:151": {
+      "canopyPct": 15.9,
+      "canopyChange10y": 5.3,
+      "treeHa": 17.2,
+      "ndviVegBaselinePct": 29.9,
+      "ndviVegLatestPct": 35.3
+    },
+    "delhi:152": {
+      "canopyPct": 8.2,
+      "canopyChange10y": 2.2,
+      "treeHa": 15.1,
+      "ndviVegBaselinePct": 21.1,
+      "ndviVegLatestPct": 23.3
+    },
+    "delhi:173": {
+      "canopyPct": 43.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 444.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:174": {
+      "canopyPct": 41.5,
+      "canopyChange10y": -8.1,
+      "treeHa": 543.8,
+      "ndviVegBaselinePct": 73.9,
+      "ndviVegLatestPct": 65.8
+    },
+    "delhi:175": {
+      "canopyPct": 33.6,
+      "canopyChange10y": 3.0,
+      "treeHa": 1071.6,
+      "ndviVegBaselinePct": 70.1,
+      "ndviVegLatestPct": 73.1
+    },
+    "delhi:176": {
+      "canopyPct": 35.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 1637.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:207": {
+      "canopyPct": 22.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 172.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:208": {
+      "canopyPct": 27.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 185.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:231": {
+      "canopyPct": 1.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:232": {
+      "canopyPct": 1.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:234": {
+      "canopyPct": 21.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 18.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:235": {
+      "canopyPct": 5.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:236": {
+      "canopyPct": 6.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 7.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:237": {
+      "canopyPct": 2.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:238": {
+      "canopyPct": 8.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 10.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:239": {
+      "canopyPct": 12.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 30.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:240": {
+      "canopyPct": 19.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 17.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:103": {
+      "canopyPct": 14.4,
+      "canopyChange10y": -1.5,
+      "treeHa": 45.0,
+      "ndviVegBaselinePct": 26.9,
+      "ndviVegLatestPct": 25.3
+    },
+    "delhi:96": {
+      "canopyPct": 2.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:97": {
+      "canopyPct": 5.0,
+      "canopyChange10y": 2.8,
+      "treeHa": 17.0,
+      "ndviVegBaselinePct": 16.8,
+      "ndviVegLatestPct": 19.7
+    },
+    "delhi:98": {
+      "canopyPct": 5.0,
+      "canopyChange10y": 0.5,
+      "treeHa": 7.9,
+      "ndviVegBaselinePct": 14.0,
+      "ndviVegLatestPct": 14.5
+    },
+    "delhi:122": {
+      "canopyPct": 7.6,
+      "canopyChange10y": 0.3,
+      "treeHa": 74.5,
+      "ndviVegBaselinePct": 29.3,
+      "ndviVegLatestPct": 29.6
+    },
+    "delhi:71": {
+      "canopyPct": 10.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 10.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:72": {
+      "canopyPct": 23.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 66.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:69": {
+      "canopyPct": 34.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 79.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:74": {
+      "canopyPct": 8.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 19.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:75": {
+      "canopyPct": 13.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 17.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:76": {
+      "canopyPct": 7.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 8.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:77": {
+      "canopyPct": 27.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 91.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:78": {
+      "canopyPct": 45.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 157.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:79": {
+      "canopyPct": 5.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 3.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:114": {
+      "canopyPct": 3.8,
+      "canopyChange10y": 5.0,
+      "treeHa": 6.0,
+      "ndviVegBaselinePct": 13.4,
+      "ndviVegLatestPct": 18.5
+    },
+    "delhi:115": {
+      "canopyPct": 6.6,
+      "canopyChange10y": -2.5,
+      "treeHa": 5.9,
+      "ndviVegBaselinePct": 13.8,
+      "ndviVegLatestPct": 11.3
+    },
+    "delhi:116": {
+      "canopyPct": 31.5,
+      "canopyChange10y": 3.2,
+      "treeHa": 81.3,
+      "ndviVegBaselinePct": 42.3,
+      "ndviVegLatestPct": 45.5
+    },
+    "delhi:125": {
+      "canopyPct": 10.1,
+      "canopyChange10y": -6.7,
+      "treeHa": 16.7,
+      "ndviVegBaselinePct": 12.9,
+      "ndviVegLatestPct": 6.3
+    },
+    "delhi:126": {
+      "canopyPct": 0.9,
+      "canopyChange10y": 0.9,
+      "treeHa": 0.9,
+      "ndviVegBaselinePct": 2.2,
+      "ndviVegLatestPct": 3.1
+    },
+    "delhi:127": {
+      "canopyPct": 0.5,
+      "canopyChange10y": -1.1,
+      "treeHa": 0.4,
+      "ndviVegBaselinePct": 3.7,
+      "ndviVegLatestPct": 2.7
+    },
+    "delhi:128": {
+      "canopyPct": 0.8,
+      "canopyChange10y": 1.1,
+      "treeHa": 1.6,
+      "ndviVegBaselinePct": 2.9,
+      "ndviVegLatestPct": 4.0
+    },
+    "delhi:129": {
+      "canopyPct": 1.5,
+      "canopyChange10y": 2.2,
+      "treeHa": 2.1,
+      "ndviVegBaselinePct": 3.4,
+      "ndviVegLatestPct": 5.6
+    },
+    "delhi:136": {
+      "canopyPct": 24.8,
+      "canopyChange10y": 0.9,
+      "treeHa": 304.7,
+      "ndviVegBaselinePct": 45.9,
+      "ndviVegLatestPct": 46.9
+    },
+    "delhi:137": {
+      "canopyPct": 8.6,
+      "canopyChange10y": -8.2,
+      "treeHa": 89.5,
+      "ndviVegBaselinePct": 24.8,
+      "ndviVegLatestPct": 16.6
+    },
+    "delhi:209": {
+      "canopyPct": 19.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 31.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:21": {
+      "canopyPct": 30.5,
+      "canopyChange10y": 1.5,
+      "treeHa": 140.8,
+      "ndviVegBaselinePct": 44.1,
+      "ndviVegLatestPct": 45.5
+    },
+    "delhi:210": {
+      "canopyPct": 6.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 5.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:211": {
+      "canopyPct": 24.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 86.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:212": {
+      "canopyPct": 21.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 32.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:213": {
+      "canopyPct": 6.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:214": {
+      "canopyPct": 21.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 92.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:215": {
+      "canopyPct": 14.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 19.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:216": {
+      "canopyPct": 8.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 17.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:217": {
+      "canopyPct": 6.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 5.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:68": {
+      "canopyPct": 12.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 25.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:67": {
+      "canopyPct": 23.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 44.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:66": {
+      "canopyPct": 32.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 77.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:65": {
+      "canopyPct": 36.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 45.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:64": {
+      "canopyPct": 15.6,
+      "canopyChange10y": 6.8,
+      "treeHa": 15.9,
+      "ndviVegBaselinePct": 35.9,
+      "ndviVegLatestPct": 42.7
+    },
+    "delhi:63": {
+      "canopyPct": 16.2,
+      "canopyChange10y": 2.0,
+      "treeHa": 33.5,
+      "ndviVegBaselinePct": 25.1,
+      "ndviVegLatestPct": 27.2
+    },
+    "delhi:62": {
+      "canopyPct": 12.5,
+      "canopyChange10y": 0.4,
+      "treeHa": 32.3,
+      "ndviVegBaselinePct": 24.7,
+      "ndviVegLatestPct": 25.1
+    },
+    "delhi:61": {
+      "canopyPct": 5.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:60": {
+      "canopyPct": 26.1,
+      "canopyChange10y": 5.7,
+      "treeHa": 100.2,
+      "ndviVegBaselinePct": 38.8,
+      "ndviVegLatestPct": 44.5
+    },
+    "delhi:59": {
+      "canopyPct": 32.2,
+      "canopyChange10y": -0.7,
+      "treeHa": 109.6,
+      "ndviVegBaselinePct": 47.3,
+      "ndviVegLatestPct": 46.6
+    },
+    "delhi:58": {
+      "canopyPct": 20.4,
+      "canopyChange10y": 0.2,
+      "treeHa": 45.3,
+      "ndviVegBaselinePct": 36.3,
+      "ndviVegLatestPct": 36.5
+    },
+    "delhi:57": {
+      "canopyPct": 28.0,
+      "canopyChange10y": 0.6,
+      "treeHa": 79.3,
+      "ndviVegBaselinePct": 39.8,
+      "ndviVegLatestPct": 40.5
+    },
+    "delhi:56": {
+      "canopyPct": 32.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 68.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:55": {
+      "canopyPct": 28.0,
+      "canopyChange10y": 4.9,
+      "treeHa": 61.9,
+      "ndviVegBaselinePct": 90.1,
+      "ndviVegLatestPct": 95.1
+    },
+    "delhi:54": {
+      "canopyPct": 30.1,
+      "canopyChange10y": 1.1,
+      "treeHa": 73.8,
+      "ndviVegBaselinePct": 40.3,
+      "ndviVegLatestPct": 41.4
+    },
+    "delhi:53": {
+      "canopyPct": 20.1,
+      "canopyChange10y": 0.9,
+      "treeHa": 48.0,
+      "ndviVegBaselinePct": 27.5,
+      "ndviVegLatestPct": 28.4
+    },
+    "delhi:52": {
+      "canopyPct": 12.7,
+      "canopyChange10y": 1.4,
+      "treeHa": 15.4,
+      "ndviVegBaselinePct": 21.7,
+      "ndviVegLatestPct": 23.1
+    },
+    "delhi:51": {
+      "canopyPct": 23.2,
+      "canopyChange10y": 0.4,
+      "treeHa": 51.8,
+      "ndviVegBaselinePct": 34.3,
+      "ndviVegLatestPct": 34.7
+    },
+    "delhi:50": {
+      "canopyPct": 27.3,
+      "canopyChange10y": 3.7,
+      "treeHa": 82.9,
+      "ndviVegBaselinePct": 45.1,
+      "ndviVegLatestPct": 48.8
+    },
+    "delhi:48": {
+      "canopyPct": 11.4,
+      "canopyChange10y": 2.3,
+      "treeHa": 16.9,
+      "ndviVegBaselinePct": 32.1,
+      "ndviVegLatestPct": 34.4
+    },
+    "delhi:46": {
+      "canopyPct": 8.7,
+      "canopyChange10y": -0.9,
+      "treeHa": 8.2,
+      "ndviVegBaselinePct": 25.0,
+      "ndviVegLatestPct": 24.1
+    },
+    "delhi:45": {
+      "canopyPct": 11.2,
+      "canopyChange10y": 2.1,
+      "treeHa": 24.3,
+      "ndviVegBaselinePct": 24.7,
+      "ndviVegLatestPct": 26.8
+    },
+    "delhi:44": {
+      "canopyPct": 24.0,
+      "canopyChange10y": -4.1,
+      "treeHa": 131.7,
+      "ndviVegBaselinePct": 32.2,
+      "ndviVegLatestPct": 28.1
+    },
+    "delhi:43": {
+      "canopyPct": 9.7,
+      "canopyChange10y": -1.1,
+      "treeHa": 23.3,
+      "ndviVegBaselinePct": 14.9,
+      "ndviVegLatestPct": 13.8
+    },
+    "delhi:42": {
+      "canopyPct": 6.8,
+      "canopyChange10y": 0.9,
+      "treeHa": 13.5,
+      "ndviVegBaselinePct": 18.5,
+      "ndviVegLatestPct": 19.4
+    },
+    "delhi:41": {
+      "canopyPct": 20.7,
+      "canopyChange10y": -0.6,
+      "treeHa": 54.1,
+      "ndviVegBaselinePct": 36.6,
+      "ndviVegLatestPct": 36.0
+    },
+    "delhi:40": {
+      "canopyPct": 5.5,
+      "canopyChange10y": 0.8,
+      "treeHa": 4.8,
+      "ndviVegBaselinePct": 15.6,
+      "ndviVegLatestPct": 16.4
+    },
+    "delhi:37": {
+      "canopyPct": 13.3,
+      "canopyChange10y": 7.4,
+      "treeHa": 10.1,
+      "ndviVegBaselinePct": 29.0,
+      "ndviVegLatestPct": 36.3
+    },
+    "delhi:35": {
+      "canopyPct": 1.3,
+      "canopyChange10y": -1.9,
+      "treeHa": 4.0,
+      "ndviVegBaselinePct": 4.0,
+      "ndviVegLatestPct": 2.1
+    },
+    "delhi:29": {
+      "canopyPct": 5.4,
+      "canopyChange10y": 3.3,
+      "treeHa": 202.4,
+      "ndviVegBaselinePct": 29.2,
+      "ndviVegLatestPct": 32.4
+    },
+    "delhi:27": {
+      "canopyPct": 6.5,
+      "canopyChange10y": 4.9,
+      "treeHa": 302.6,
+      "ndviVegBaselinePct": 28.4,
+      "ndviVegLatestPct": 33.3
+    },
+    "delhi:25": {
+      "canopyPct": 6.8,
+      "canopyChange10y": -4.7,
+      "treeHa": 56.4,
+      "ndviVegBaselinePct": 28.3,
+      "ndviVegLatestPct": 23.7
+    },
+    "delhi:24": {
+      "canopyPct": 14.6,
+      "canopyChange10y": 0.3,
+      "treeHa": 28.9,
+      "ndviVegBaselinePct": 23.5,
+      "ndviVegLatestPct": 23.8
+    },
+    "delhi:230": {
+      "canopyPct": 9.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 12.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:229": {
+      "canopyPct": 10.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 21.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:228": {
+      "canopyPct": 20.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 68.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:227": {
+      "canopyPct": 14.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 66.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:225": {
+      "canopyPct": 13.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 59.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:223": {
+      "canopyPct": 7.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 8.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:222": {
+      "canopyPct": 1.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:22": {
+      "canopyPct": 12.4,
+      "canopyChange10y": -0.6,
+      "treeHa": 25.6,
+      "ndviVegBaselinePct": 29.1,
+      "ndviVegLatestPct": 28.5
+    },
+    "delhi:219": {
+      "canopyPct": 19.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 45.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:218": {
+      "canopyPct": 3.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 3.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:100": {
+      "canopyPct": 20.7,
+      "canopyChange10y": 1.8,
+      "treeHa": 44.1,
+      "ndviVegBaselinePct": 28.2,
+      "ndviVegLatestPct": 29.9
+    },
+    "delhi:147": {
+      "canopyPct": 9.1,
+      "canopyChange10y": 5.4,
+      "treeHa": 20.3,
+      "ndviVegBaselinePct": 15.9,
+      "ndviVegLatestPct": 21.3
+    },
+    "delhi:131": {
+      "canopyPct": 16.4,
+      "canopyChange10y": 6.2,
+      "treeHa": 10.9,
+      "ndviVegBaselinePct": 20.7,
+      "ndviVegLatestPct": 26.9
+    },
+    "delhi:132": {
+      "canopyPct": 3.3,
+      "canopyChange10y": 2.8,
+      "treeHa": 2.1,
+      "ndviVegBaselinePct": 3.8,
+      "ndviVegLatestPct": 6.6
+    },
+    "delhi:30": {
+      "canopyPct": 7.4,
+      "canopyChange10y": 0.4,
+      "treeHa": 391.2,
+      "ndviVegBaselinePct": 30.2,
+      "ndviVegLatestPct": 30.7
+    },
+    "delhi:95": {
+      "canopyPct": 24.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 61.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:94": {
+      "canopyPct": 4.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 5.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:92": {
+      "canopyPct": 19.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 14.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:91": {
+      "canopyPct": 11.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 25.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:90": {
+      "canopyPct": 20.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 30.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:70": {
+      "canopyPct": 6.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 8.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:4": {
+      "canopyPct": 5.7,
+      "canopyChange10y": -9.2,
+      "treeHa": 300.9,
+      "ndviVegBaselinePct": 54.8,
+      "ndviVegLatestPct": 45.6
+    },
+    "delhi:3": {
+      "canopyPct": 8.8,
+      "canopyChange10y": -3.1,
+      "treeHa": 432.0,
+      "ndviVegBaselinePct": 48.5,
+      "ndviVegLatestPct": 45.5
+    },
+    "delhi:26": {
+      "canopyPct": 7.4,
+      "canopyChange10y": -3.7,
+      "treeHa": 97.8,
+      "ndviVegBaselinePct": 44.1,
+      "ndviVegLatestPct": 40.4
+    },
+    "delhi:2": {
+      "canopyPct": 4.5,
+      "canopyChange10y": -17.8,
+      "treeHa": 95.7,
+      "ndviVegBaselinePct": 46.9,
+      "ndviVegLatestPct": 29.1
+    },
+    "delhi:9": {
+      "canopyPct": 24.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 26.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:8": {
+      "canopyPct": 16.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 184.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:6": {
+      "canopyPct": 4.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 21.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:28": {
+      "canopyPct": 6.5,
+      "canopyChange10y": -1.5,
+      "treeHa": 367.9,
+      "ndviVegBaselinePct": 47.4,
+      "ndviVegLatestPct": 45.9
+    },
+    "delhi:19": {
+      "canopyPct": 4.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 16.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:17": {
+      "canopyPct": 13.8,
+      "canopyChange10y": 4.1,
+      "treeHa": 41.7,
+      "ndviVegBaselinePct": 19.5,
+      "ndviVegLatestPct": 23.6
+    },
+    "delhi:16": {
+      "canopyPct": 1.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:15": {
+      "canopyPct": 7.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 12.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:144": {
+      "canopyPct": 33.3,
+      "canopyChange10y": -2.0,
+      "treeHa": 245.0,
+      "ndviVegBaselinePct": 48.1,
+      "ndviVegLatestPct": 46.1
+    },
+    "delhi:143": {
+      "canopyPct": 22.6,
+      "canopyChange10y": -13.7,
+      "treeHa": 490.3,
+      "ndviVegBaselinePct": 51.3,
+      "ndviVegLatestPct": 37.6
+    },
+    "delhi:141": {
+      "canopyPct": 27.2,
+      "canopyChange10y": -4.0,
+      "treeHa": 620.7,
+      "ndviVegBaselinePct": 49.6,
+      "ndviVegLatestPct": 45.6
+    },
+    "delhi:14": {
+      "canopyPct": 1.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:13": {
+      "canopyPct": 26.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 182.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:12": {
+      "canopyPct": 39.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 107.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:10": {
+      "canopyPct": 40.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 191.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:101": {
+      "canopyPct": 10.6,
+      "canopyChange10y": 0.6,
+      "treeHa": 23.0,
+      "ndviVegBaselinePct": 23.4,
+      "ndviVegLatestPct": 24.0
+    },
+    "delhi:102": {
+      "canopyPct": 9.9,
+      "canopyChange10y": -5.6,
+      "treeHa": 6.1,
+      "ndviVegBaselinePct": 21.1,
+      "ndviVegLatestPct": 15.5
+    },
+    "delhi:105": {
+      "canopyPct": 12.2,
+      "canopyChange10y": 2.1,
+      "treeHa": 26.5,
+      "ndviVegBaselinePct": 21.2,
+      "ndviVegLatestPct": 23.4
+    },
+    "delhi:110": {
+      "canopyPct": 19.0,
+      "canopyChange10y": 4.4,
+      "treeHa": 46.2,
+      "ndviVegBaselinePct": 28.7,
+      "ndviVegLatestPct": 33.1
+    },
+    "delhi:111": {
+      "canopyPct": 15.4,
+      "canopyChange10y": 1.8,
+      "treeHa": 34.5,
+      "ndviVegBaselinePct": 28.9,
+      "ndviVegLatestPct": 30.7
+    },
+    "delhi:112": {
+      "canopyPct": 16.2,
+      "canopyChange10y": 4.9,
+      "treeHa": 24.0,
+      "ndviVegBaselinePct": 32.3,
+      "ndviVegLatestPct": 37.2
+    },
+    "delhi:148": {
+      "canopyPct": 0.1,
+      "canopyChange10y": 0.4,
+      "treeHa": 0.1,
+      "ndviVegBaselinePct": 1.1,
+      "ndviVegLatestPct": 1.6
+    },
+    "delhi:23": {
+      "canopyPct": 0.5,
+      "canopyChange10y": -2.9,
+      "treeHa": 1.1,
+      "ndviVegBaselinePct": 5.9,
+      "ndviVegLatestPct": 2.9
+    },
+    "delhi:31": {
+      "canopyPct": 1.5,
+      "canopyChange10y": -3.6,
+      "treeHa": 2.9,
+      "ndviVegBaselinePct": 9.6,
+      "ndviVegLatestPct": 6.0
+    },
+    "delhi:34": {
+      "canopyPct": 3.2,
+      "canopyChange10y": -8.3,
+      "treeHa": 16.7,
+      "ndviVegBaselinePct": 21.5,
+      "ndviVegLatestPct": 13.2
+    },
+    "delhi:39": {
+      "canopyPct": 4.4,
+      "canopyChange10y": 5.6,
+      "treeHa": 2.5,
+      "ndviVegBaselinePct": 19.2,
+      "ndviVegLatestPct": 24.8
+    },
+    "delhi:49": {
+      "canopyPct": 29.8,
+      "canopyChange10y": 2.3,
+      "treeHa": 98.3,
+      "ndviVegBaselinePct": 41.9,
+      "ndviVegLatestPct": 44.1
+    },
+    "delhi:18": {
+      "canopyPct": 2.4,
+      "canopyChange10y": -0.3,
+      "treeHa": 14.3,
+      "ndviVegBaselinePct": 14.3,
+      "ndviVegLatestPct": 14.0
+    },
+    "delhi:254": {
+      "canopyPct": 3.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:139": {
+      "canopyPct": 6.2,
+      "canopyChange10y": -12.1,
+      "treeHa": 191.8,
+      "ndviVegBaselinePct": 44.6,
+      "ndviVegLatestPct": 32.5
+    },
+    "delhi:99": {
+      "canopyPct": 12.9,
+      "canopyChange10y": 4.6,
+      "treeHa": 11.6,
+      "ndviVegBaselinePct": 25.1,
+      "ndviVegLatestPct": 29.7
+    },
+    "delhi:47": {
+      "canopyPct": 8.0,
+      "canopyChange10y": 5.3,
+      "treeHa": 7.6,
+      "ndviVegBaselinePct": 19.5,
+      "ndviVegLatestPct": 24.8
+    },
+    "delhi:155": {
+      "canopyPct": 34.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 52.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:145": {
+      "canopyPct": 6.1,
+      "canopyChange10y": 2.4,
+      "treeHa": 16.6,
+      "ndviVegBaselinePct": 14.2,
+      "ndviVegLatestPct": 16.5
+    },
+    "delhi:172": {
+      "canopyPct": 47.0,
+      "canopyChange10y": -0.5,
+      "treeHa": 1057.6,
+      "ndviVegBaselinePct": 68.6,
+      "ndviVegLatestPct": 68.1
+    },
+    "delhi:226": {
+      "canopyPct": 4.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 4.8,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:104": {
+      "canopyPct": 6.4,
+      "canopyChange10y": 4.2,
+      "treeHa": 3.7,
+      "ndviVegBaselinePct": 25.2,
+      "ndviVegLatestPct": 29.3
+    },
+    "delhi:149": {
+      "canopyPct": 40.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 162.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:167": {
+      "canopyPct": 38.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 86.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:163": {
+      "canopyPct": 51.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 190.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:164": {
+      "canopyPct": 29.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 70.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:158": {
+      "canopyPct": 18.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 28.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:130": {
+      "canopyPct": 7.4,
+      "canopyChange10y": 3.5,
+      "treeHa": 19.5,
+      "ndviVegBaselinePct": 13.0,
+      "ndviVegLatestPct": 16.6
+    },
+    "delhi:38": {
+      "canopyPct": 9.1,
+      "canopyChange10y": 6.6,
+      "treeHa": 4.9,
+      "ndviVegBaselinePct": 22.5,
+      "ndviVegLatestPct": 29.2
+    },
+    "delhi:106": {
+      "canopyPct": 8.8,
+      "canopyChange10y": 0.4,
+      "treeHa": 8.3,
+      "ndviVegBaselinePct": 23.3,
+      "ndviVegLatestPct": 23.7
+    },
+    "delhi:169": {
+      "canopyPct": 52.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 332.9,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:1": {
+      "canopyPct": 8.9,
+      "canopyChange10y": -5.0,
+      "treeHa": 179.7,
+      "ndviVegBaselinePct": 50.5,
+      "ndviVegLatestPct": 45.6
+    },
+    "delhi:5": {
+      "canopyPct": 11.0,
+      "canopyChange10y": -4.8,
+      "treeHa": 140.8,
+      "ndviVegBaselinePct": 42.9,
+      "ndviVegLatestPct": 38.1
+    },
+    "delhi:7": {
+      "canopyPct": 7.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 121.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:220": {
+      "canopyPct": 18.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 30.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:224": {
+      "canopyPct": 26.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 47.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:221": {
+      "canopyPct": 18.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 25.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:233": {
+      "canopyPct": 7.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 9.6,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:251": {
+      "canopyPct": 12.4,
+      "canopyChange10y": 0.0,
+      "treeHa": 24.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:253": {
+      "canopyPct": 5.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 6.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:267": {
+      "canopyPct": 0.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:177": {
+      "canopyPct": 18.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 124.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:178": {
+      "canopyPct": 32.7,
+      "canopyChange10y": 0.0,
+      "treeHa": 82.5,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:170": {
+      "canopyPct": 70.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 215.3,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:186": {
+      "canopyPct": 16.2,
+      "canopyChange10y": 0.0,
+      "treeHa": 46.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:179": {
+      "canopyPct": 11.5,
+      "canopyChange10y": 0.0,
+      "treeHa": 23.2,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:205": {
+      "canopyPct": 37.9,
+      "canopyChange10y": 0.0,
+      "treeHa": 108.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:138": {
+      "canopyPct": 2.5,
+      "canopyChange10y": -4.9,
+      "treeHa": 5.1,
+      "ndviVegBaselinePct": 12.6,
+      "ndviVegLatestPct": 7.7
+    },
+    "delhi:20": {
+      "canopyPct": 4.0,
+      "canopyChange10y": 0.0,
+      "treeHa": 2.7,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:121": {
+      "canopyPct": 10.9,
+      "canopyChange10y": -3.7,
+      "treeHa": 68.9,
+      "ndviVegBaselinePct": 22.6,
+      "ndviVegLatestPct": 18.8
+    },
+    "delhi:124": {
+      "canopyPct": 20.0,
+      "canopyChange10y": 2.5,
+      "treeHa": 49.3,
+      "ndviVegBaselinePct": 31.5,
+      "ndviVegLatestPct": 33.9
+    },
+    "delhi:123": {
+      "canopyPct": 9.1,
+      "canopyChange10y": -1.7,
+      "treeHa": 15.4,
+      "ndviVegBaselinePct": 19.4,
+      "ndviVegLatestPct": 17.7
+    },
+    "delhi:113": {
+      "canopyPct": 11.0,
+      "canopyChange10y": 2.0,
+      "treeHa": 13.1,
+      "ndviVegBaselinePct": 23.6,
+      "ndviVegLatestPct": 25.6
+    },
+    "delhi:153": {
+      "canopyPct": 47.6,
+      "canopyChange10y": 0.0,
+      "treeHa": 239.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:93": {
+      "canopyPct": 2.8,
+      "canopyChange10y": 0.0,
+      "treeHa": 1.1,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:32": {
+      "canopyPct": 8.2,
+      "canopyChange10y": -3.6,
+      "treeHa": 33.5,
+      "ndviVegBaselinePct": 17.6,
+      "ndviVegLatestPct": 14.0
+    },
+    "delhi:36": {
+      "canopyPct": 0.8,
+      "canopyChange10y": -0.0,
+      "treeHa": 0.9,
+      "ndviVegBaselinePct": 1.1,
+      "ndviVegLatestPct": 1.1
+    },
+    "delhi:33": {
+      "canopyPct": 2.7,
+      "canopyChange10y": -3.6,
+      "treeHa": 2.0,
+      "ndviVegBaselinePct": 7.9,
+      "ndviVegLatestPct": 4.3
+    },
+    "delhi:73": {
+      "canopyPct": 33.3,
+      "canopyChange10y": 0.0,
+      "treeHa": 49.4,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:107": {
+      "canopyPct": 3.9,
+      "canopyChange10y": 1.3,
+      "treeHa": 1.8,
+      "ndviVegBaselinePct": 15.1,
+      "ndviVegLatestPct": 16.4
+    },
+    "delhi:270": {
+      "canopyPct": 0.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 0.0,
+      "ndviVegBaselinePct": 0.0,
+      "ndviVegLatestPct": 0.0
+    },
+    "delhi:142": {
+      "canopyPct": 3.5,
+      "canopyChange10y": -5.7,
+      "treeHa": 0.8,
+      "ndviVegBaselinePct": 54.5,
+      "ndviVegLatestPct": 48.8
+    },
+    "bengaluru:w1": {
+      "canopyPct": 23.1,
+      "canopyChange10y": 0.0,
+      "treeHa": 230.8,
+      "ndviVegBaselinePct": 42.8,
+      "ndviVegLatestPct": 42.8
+    },
+    "bengaluru:w2": {
+      "canopyPct": 28.4,
+      "canopyChange10y": 1.8,
+      "treeHa": 196.6,
+      "ndviVegBaselinePct": 51.4,
+      "ndviVegLatestPct": 53.1
+    },
+    "bengaluru:w3": {
+      "canopyPct": 33.5,
+      "canopyChange10y": 1.7,
+      "treeHa": 129.2,
+      "ndviVegBaselinePct": 43.8,
+      "ndviVegLatestPct": 45.5
+    },
+    "bengaluru:w4": {
+      "canopyPct": 9.0,
+      "canopyChange10y": -10.3,
+      "treeHa": 46.1,
+      "ndviVegBaselinePct": 31.6,
+      "ndviVegLatestPct": 21.3
+    },
+    "bengaluru:w5": {
+      "canopyPct": 33.8,
+      "canopyChange10y": -0.7,
+      "treeHa": 133.2,
+      "ndviVegBaselinePct": 44.7,
+      "ndviVegLatestPct": 44.1
+    },
+    "bengaluru:w17": {
+      "canopyPct": 27.2,
+      "canopyChange10y": 3.5,
+      "treeHa": 176.5,
+      "ndviVegBaselinePct": 40.5,
+      "ndviVegLatestPct": 44.0
+    },
+    "bengaluru:w20": {
+      "canopyPct": 8.3,
+      "canopyChange10y": 6.1,
+      "treeHa": 9.9,
+      "ndviVegBaselinePct": 13.3,
+      "ndviVegLatestPct": 19.4
+    },
+    "bengaluru:w59": {
+      "canopyPct": 6.5,
+      "canopyChange10y": 5.7,
+      "treeHa": 5.8,
+      "ndviVegBaselinePct": 7.6,
+      "ndviVegLatestPct": 13.2
+    },
+    "bengaluru:w60": {
+      "canopyPct": 53.5,
+      "canopyChange10y": 0.6,
+      "treeHa": 391.6,
+      "ndviVegBaselinePct": 59.3,
+      "ndviVegLatestPct": 59.9
+    },
+    "bengaluru:w61": {
+      "canopyPct": 29.4,
+      "canopyChange10y": 6.4,
+      "treeHa": 53.7,
+      "ndviVegBaselinePct": 35.4,
+      "ndviVegLatestPct": 41.8
+    },
+    "bengaluru:w37": {
+      "canopyPct": 2.8,
+      "canopyChange10y": 2.2,
+      "treeHa": 1.5,
+      "ndviVegBaselinePct": 3.0,
+      "ndviVegLatestPct": 5.2
+    },
+    "bengaluru:w41": {
+      "canopyPct": 15.1,
+      "canopyChange10y": 6.0,
+      "treeHa": 43.1,
+      "ndviVegBaselinePct": 24.4,
+      "ndviVegLatestPct": 30.3
+    },
+    "bengaluru:w23": {
+      "canopyPct": 13.4,
+      "canopyChange10y": 5.4,
+      "treeHa": 62.0,
+      "ndviVegBaselinePct": 20.9,
+      "ndviVegLatestPct": 26.4
+    },
+    "bengaluru:w53": {
+      "canopyPct": 18.7,
+      "canopyChange10y": 10.5,
+      "treeHa": 18.2,
+      "ndviVegBaselinePct": 24.1,
+      "ndviVegLatestPct": 34.6
+    },
+    "bengaluru:w50": {
+      "canopyPct": 10.5,
+      "canopyChange10y": 7.3,
+      "treeHa": 19.8,
+      "ndviVegBaselinePct": 13.6,
+      "ndviVegLatestPct": 20.8
+    },
+    "bengaluru:w62": {
+      "canopyPct": 7.4,
+      "canopyChange10y": 4.6,
+      "treeHa": 6.9,
+      "ndviVegBaselinePct": 10.5,
+      "ndviVegLatestPct": 15.0
+    },
+    "bengaluru:w64": {
+      "canopyPct": 13.1,
+      "canopyChange10y": 7.8,
+      "treeHa": 18.1,
+      "ndviVegBaselinePct": 20.9,
+      "ndviVegLatestPct": 28.8
+    },
+    "bengaluru:w65": {
+      "canopyPct": 16.6,
+      "canopyChange10y": 3.9,
+      "treeHa": 11.5,
+      "ndviVegBaselinePct": 20.3,
+      "ndviVegLatestPct": 24.2
+    },
+    "bengaluru:w119": {
+      "canopyPct": 44.9,
+      "canopyChange10y": 7.3,
+      "treeHa": 163.7,
+      "ndviVegBaselinePct": 57.3,
+      "ndviVegLatestPct": 64.6
+    },
+    "bengaluru:w132": {
+      "canopyPct": 7.9,
+      "canopyChange10y": 4.3,
+      "treeHa": 5.6,
+      "ndviVegBaselinePct": 9.4,
+      "ndviVegLatestPct": 13.8
+    },
+    "bengaluru:w134": {
+      "canopyPct": 18.2,
+      "canopyChange10y": 10.9,
+      "treeHa": 23.7,
+      "ndviVegBaselinePct": 17.8,
+      "ndviVegLatestPct": 28.7
+    },
+    "bengaluru:w63": {
+      "canopyPct": 3.1,
+      "canopyChange10y": 3.6,
+      "treeHa": 2.0,
+      "ndviVegBaselinePct": 4.1,
+      "ndviVegLatestPct": 7.6
+    },
+    "bengaluru:w26": {
+      "canopyPct": 2.8,
+      "canopyChange10y": 1.7,
+      "treeHa": 4.3,
+      "ndviVegBaselinePct": 6.2,
+      "ndviVegLatestPct": 7.9
+    },
+    "bengaluru:w27": {
+      "canopyPct": 1.9,
+      "canopyChange10y": 3.2,
+      "treeHa": 2.3,
+      "ndviVegBaselinePct": 3.2,
+      "ndviVegLatestPct": 6.4
+    },
+    "bengaluru:w45": {
+      "canopyPct": 25.2,
+      "canopyChange10y": 6.8,
+      "treeHa": 75.0,
+      "ndviVegBaselinePct": 28.3,
+      "ndviVegLatestPct": 35.1
+    },
+    "bengaluru:w56": {
+      "canopyPct": 4.7,
+      "canopyChange10y": 6.7,
+      "treeHa": 3.5,
+      "ndviVegBaselinePct": 4.1,
+      "ndviVegLatestPct": 10.8
+    },
+    "bengaluru:w57": {
+      "canopyPct": 4.2,
+      "canopyChange10y": 6.1,
+      "treeHa": 2.9,
+      "ndviVegBaselinePct": 5.0,
+      "ndviVegLatestPct": 11.0
+    },
+    "bengaluru:w58": {
+      "canopyPct": 1.8,
+      "canopyChange10y": 1.7,
+      "treeHa": 1.4,
+      "ndviVegBaselinePct": 2.2,
+      "ndviVegLatestPct": 3.8
+    },
+    "bengaluru:w145": {
+      "canopyPct": 11.0,
+      "canopyChange10y": 4.4,
+      "treeHa": 10.8,
+      "ndviVegBaselinePct": 12.9,
+      "ndviVegLatestPct": 17.2
+    },
+    "bengaluru:w144": {
+      "canopyPct": 9.4,
+      "canopyChange10y": 6.6,
+      "treeHa": 8.1,
+      "ndviVegBaselinePct": 11.9,
+      "ndviVegLatestPct": 18.5
+    },
+    "bengaluru:w143": {
+      "canopyPct": 8.8,
+      "canopyChange10y": 4.6,
+      "treeHa": 6.5,
+      "ndviVegBaselinePct": 11.2,
+      "ndviVegLatestPct": 15.9
+    },
+    "bengaluru:w141": {
+      "canopyPct": 15.0,
+      "canopyChange10y": 7.2,
+      "treeHa": 12.6,
+      "ndviVegBaselinePct": 16.0,
+      "ndviVegLatestPct": 23.3
+    },
+    "bengaluru:w142": {
+      "canopyPct": 9.0,
+      "canopyChange10y": 6.7,
+      "treeHa": 9.2,
+      "ndviVegBaselinePct": 12.1,
+      "ndviVegLatestPct": 18.8
+    },
+    "bengaluru:w140": {
+      "canopyPct": 13.3,
+      "canopyChange10y": 5.4,
+      "treeHa": 7.4,
+      "ndviVegBaselinePct": 13.8,
+      "ndviVegLatestPct": 19.1
+    },
+    "bengaluru:w139": {
+      "canopyPct": 4.0,
+      "canopyChange10y": 3.9,
+      "treeHa": 1.8,
+      "ndviVegBaselinePct": 4.5,
+      "ndviVegLatestPct": 8.4
+    },
+    "bengaluru:w135": {
+      "canopyPct": 18.6,
+      "canopyChange10y": 12.5,
+      "treeHa": 15.4,
+      "ndviVegBaselinePct": 16.9,
+      "ndviVegLatestPct": 29.4
+    },
+    "bengaluru:w133": {
+      "canopyPct": 15.0,
+      "canopyChange10y": 6.5,
+      "treeHa": 29.3,
+      "ndviVegBaselinePct": 17.7,
+      "ndviVegLatestPct": 24.2
+    },
+    "bengaluru:w130": {
+      "canopyPct": 15.1,
+      "canopyChange10y": 4.1,
+      "treeHa": 10.5,
+      "ndviVegBaselinePct": 16.1,
+      "ndviVegLatestPct": 20.1
+    },
+    "bengaluru:w131": {
+      "canopyPct": 23.0,
+      "canopyChange10y": 9.0,
+      "treeHa": 35.1,
+      "ndviVegBaselinePct": 25.0,
+      "ndviVegLatestPct": 34.0
+    },
+    "bengaluru:w120": {
+      "canopyPct": 24.8,
+      "canopyChange10y": 6.5,
+      "treeHa": 37.8,
+      "ndviVegBaselinePct": 30.4,
+      "ndviVegLatestPct": 37.0
+    },
+    "bengaluru:w125": {
+      "canopyPct": 6.8,
+      "canopyChange10y": 9.1,
+      "treeHa": 6.1,
+      "ndviVegBaselinePct": 7.4,
+      "ndviVegLatestPct": 16.5
+    },
+    "bengaluru:w138": {
+      "canopyPct": 1.1,
+      "canopyChange10y": 1.2,
+      "treeHa": 0.8,
+      "ndviVegBaselinePct": 1.1,
+      "ndviVegLatestPct": 2.3
+    },
+    "bengaluru:w137": {
+      "canopyPct": 15.6,
+      "canopyChange10y": 12.4,
+      "treeHa": 12.3,
+      "ndviVegBaselinePct": 18.1,
+      "ndviVegLatestPct": 30.6
+    },
+    "bengaluru:w136": {
+      "canopyPct": 2.0,
+      "canopyChange10y": 6.4,
+      "treeHa": 1.6,
+      "ndviVegBaselinePct": 4.1,
+      "ndviVegLatestPct": 10.5
+    },
+    "bengaluru:w33": {
+      "canopyPct": 15.7,
+      "canopyChange10y": 5.5,
+      "treeHa": 39.5,
+      "ndviVegBaselinePct": 20.6,
+      "ndviVegLatestPct": 26.1
+    },
+    "bengaluru:w210": {
+      "canopyPct": 12.2,
+      "canopyChange10y": 5.8,
+      "treeHa": 13.6,
+      "ndviVegBaselinePct": 14.0,
+      "ndviVegLatestPct": 19.9
+    },
+    "bengaluru:w212": {
+      "canopyPct": 4.8,
+      "canopyChange10y": 3.2,
+      "treeHa": 3.3,
+      "ndviVegBaselinePct": 7.0,
+      "ndviVegLatestPct": 10.2
+    },
+    "bengaluru:w213": {
+      "canopyPct": 3.2,
+      "canopyChange10y": 4.2,
+      "treeHa": 2.8,
+      "ndviVegBaselinePct": 5.0,
+      "ndviVegLatestPct": 9.1
+    },
+    "bengaluru:w214": {
+      "canopyPct": 9.1,
+      "canopyChange10y": 7.4,
+      "treeHa": 12.9,
+      "ndviVegBaselinePct": 13.1,
+      "ndviVegLatestPct": 20.5
+    },
+    "bengaluru:w34": {
+      "canopyPct": 21.6,
+      "canopyChange10y": 5.6,
+      "treeHa": 142.8,
+      "ndviVegBaselinePct": 35.5,
+      "ndviVegLatestPct": 41.0
+    },
+    "bengaluru:w243": {
+      "canopyPct": 14.8,
+      "canopyChange10y": 11.6,
+      "treeHa": 49.6,
+      "ndviVegBaselinePct": 22.8,
+      "ndviVegLatestPct": 34.4
+    },
+    "bengaluru:w106": {
+      "canopyPct": 13.5,
+      "canopyChange10y": 11.2,
+      "treeHa": 120.1,
+      "ndviVegBaselinePct": 18.3,
+      "ndviVegLatestPct": 29.5
+    },
+    "bengaluru:w115": {
+      "canopyPct": 26.1,
+      "canopyChange10y": 7.8,
+      "treeHa": 248.3,
+      "ndviVegBaselinePct": 39.6,
+      "ndviVegLatestPct": 47.5
+    },
+    "bengaluru:w114": {
+      "canopyPct": 4.4,
+      "canopyChange10y": 6.4,
+      "treeHa": 18.8,
+      "ndviVegBaselinePct": 9.8,
+      "ndviVegLatestPct": 16.3
+    },
+    "bengaluru:w107": {
+      "canopyPct": 11.8,
+      "canopyChange10y": 3.4,
+      "treeHa": 27.1,
+      "ndviVegBaselinePct": 18.6,
+      "ndviVegLatestPct": 22.0
+    },
+    "bengaluru:w122": {
+      "canopyPct": 28.7,
+      "canopyChange10y": 8.8,
+      "treeHa": 74.9,
+      "ndviVegBaselinePct": 27.0,
+      "ndviVegLatestPct": 35.8
+    },
+    "bengaluru:w123": {
+      "canopyPct": 17.3,
+      "canopyChange10y": -9.9,
+      "treeHa": 25.2,
+      "ndviVegBaselinePct": 24.9,
+      "ndviVegLatestPct": 15.0
+    },
+    "bengaluru:w51": {
+      "canopyPct": 11.2,
+      "canopyChange10y": 8.1,
+      "treeHa": 19.2,
+      "ndviVegBaselinePct": 15.4,
+      "ndviVegLatestPct": 23.5
+    },
+    "bengaluru:w54": {
+      "canopyPct": 2.5,
+      "canopyChange10y": 6.9,
+      "treeHa": 1.5,
+      "ndviVegBaselinePct": 4.3,
+      "ndviVegLatestPct": 11.2
+    },
+    "bengaluru:w55": {
+      "canopyPct": 2.5,
+      "canopyChange10y": 6.8,
+      "treeHa": 1.6,
+      "ndviVegBaselinePct": 2.2,
+      "ndviVegLatestPct": 9.0
+    },
+    "bengaluru:w129": {
+      "canopyPct": 43.3,
+      "canopyChange10y": 5.4,
+      "treeHa": 153.2,
+      "ndviVegBaselinePct": 45.5,
+      "ndviVegLatestPct": 50.9
+    },
+    "bengaluru:w121": {
+      "canopyPct": 25.3,
+      "canopyChange10y": 10.2,
+      "treeHa": 51.9,
+      "ndviVegBaselinePct": 28.4,
+      "ndviVegLatestPct": 38.6
+    },
+    "bengaluru:w124": {
+      "canopyPct": 26.6,
+      "canopyChange10y": 10.1,
+      "treeHa": 66.4,
+      "ndviVegBaselinePct": 40.8,
+      "ndviVegLatestPct": 50.9
+    },
+    "bengaluru:w40": {
+      "canopyPct": 43.7,
+      "canopyChange10y": 6.3,
+      "treeHa": 240.0,
+      "ndviVegBaselinePct": 50.4,
+      "ndviVegLatestPct": 56.7
+    },
+    "bengaluru:w93": {
+      "canopyPct": 24.0,
+      "canopyChange10y": 16.5,
+      "treeHa": 173.9,
+      "ndviVegBaselinePct": 32.3,
+      "ndviVegLatestPct": 48.8
+    },
+    "bengaluru:w42": {
+      "canopyPct": 4.1,
+      "canopyChange10y": 10.8,
+      "treeHa": 3.3,
+      "ndviVegBaselinePct": 4.1,
+      "ndviVegLatestPct": 14.9
+    },
+    "bengaluru:w31": {
+      "canopyPct": 11.6,
+      "canopyChange10y": 3.1,
+      "treeHa": 85.2,
+      "ndviVegBaselinePct": 29.2,
+      "ndviVegLatestPct": 32.3
+    },
+    "bengaluru:w32": {
+      "canopyPct": 15.1,
+      "canopyChange10y": 5.9,
+      "treeHa": 78.6,
+      "ndviVegBaselinePct": 27.1,
+      "ndviVegLatestPct": 33.1
+    },
+    "bengaluru:w21": {
+      "canopyPct": 4.6,
+      "canopyChange10y": 3.7,
+      "treeHa": 4.9,
+      "ndviVegBaselinePct": 6.9,
+      "ndviVegLatestPct": 10.6
+    },
+    "bengaluru:w22": {
+      "canopyPct": 14.4,
+      "canopyChange10y": 6.1,
+      "treeHa": 31.1,
+      "ndviVegBaselinePct": 23.1,
+      "ndviVegLatestPct": 29.2
+    },
+    "bengaluru:w24": {
+      "canopyPct": 7.7,
+      "canopyChange10y": 2.2,
+      "treeHa": 14.4,
+      "ndviVegBaselinePct": 15.7,
+      "ndviVegLatestPct": 17.9
+    },
+    "bengaluru:w25": {
+      "canopyPct": 4.1,
+      "canopyChange10y": 1.4,
+      "treeHa": 5.0,
+      "ndviVegBaselinePct": 12.9,
+      "ndviVegLatestPct": 14.2
+    },
+    "bengaluru:w43": {
+      "canopyPct": 0.6,
+      "canopyChange10y": 3.6,
+      "treeHa": 0.6,
+      "ndviVegBaselinePct": 2.0,
+      "ndviVegLatestPct": 5.6
+    },
+    "bengaluru:w44": {
+      "canopyPct": 4.1,
+      "canopyChange10y": 5.8,
+      "treeHa": 5.7,
+      "ndviVegBaselinePct": 9.2,
+      "ndviVegLatestPct": 15.0
+    },
+    "bengaluru:w46": {
+      "canopyPct": 7.9,
+      "canopyChange10y": 2.9,
+      "treeHa": 28.7,
+      "ndviVegBaselinePct": 27.5,
+      "ndviVegLatestPct": 30.4
+    },
+    "bengaluru:w47": {
+      "canopyPct": 8.4,
+      "canopyChange10y": 2.2,
+      "treeHa": 28.4,
+      "ndviVegBaselinePct": 19.7,
+      "ndviVegLatestPct": 21.9
+    },
+    "bengaluru:w36": {
+      "canopyPct": 13.9,
+      "canopyChange10y": 4.8,
+      "treeHa": 24.0,
+      "ndviVegBaselinePct": 21.1,
+      "ndviVegLatestPct": 25.8
+    },
+    "bengaluru:w48": {
+      "canopyPct": 36.4,
+      "canopyChange10y": 3.6,
+      "treeHa": 361.5,
+      "ndviVegBaselinePct": 49.8,
+      "ndviVegLatestPct": 53.4
+    },
+    "bengaluru:w49": {
+      "canopyPct": 22.6,
+      "canopyChange10y": 7.0,
+      "treeHa": 168.1,
+      "ndviVegBaselinePct": 32.4,
+      "ndviVegLatestPct": 39.5
+    },
+    "bengaluru:w117": {
+      "canopyPct": 33.3,
+      "canopyChange10y": 1.2,
+      "treeHa": 102.8,
+      "ndviVegBaselinePct": 41.7,
+      "ndviVegLatestPct": 42.9
+    },
+    "bengaluru:w118": {
+      "canopyPct": 37.6,
+      "canopyChange10y": 1.3,
+      "treeHa": 140.6,
+      "ndviVegBaselinePct": 51.1,
+      "ndviVegLatestPct": 52.4
+    },
+    "bengaluru:w211": {
+      "canopyPct": 23.3,
+      "canopyChange10y": 12.2,
+      "treeHa": 27.3,
+      "ndviVegBaselinePct": 21.8,
+      "ndviVegLatestPct": 34.0
+    },
+    "bengaluru:w52": {
+      "canopyPct": 13.1,
+      "canopyChange10y": 6.5,
+      "treeHa": 12.2,
+      "ndviVegBaselinePct": 18.0,
+      "ndviVegLatestPct": 24.6
+    },
+    "bengaluru:w216": {
+      "canopyPct": 8.4,
+      "canopyChange10y": 6.7,
+      "treeHa": 7.3,
+      "ndviVegBaselinePct": 11.5,
+      "ndviVegLatestPct": 18.2
+    },
+    "bengaluru:w215": {
+      "canopyPct": 4.1,
+      "canopyChange10y": 5.8,
+      "treeHa": 3.9,
+      "ndviVegBaselinePct": 7.9,
+      "ndviVegLatestPct": 13.7
+    },
+    "bengaluru:w224": {
+      "canopyPct": 16.9,
+      "canopyChange10y": 7.7,
+      "treeHa": 186.8,
+      "ndviVegBaselinePct": 42.8,
+      "ndviVegLatestPct": 50.5
+    },
+    "bengaluru:w181": {
+      "canopyPct": 23.9,
+      "canopyChange10y": 6.7,
+      "treeHa": 99.2,
+      "ndviVegBaselinePct": 30.6,
+      "ndviVegLatestPct": 37.3
+    },
+    "bengaluru:w200": {
+      "canopyPct": 15.2,
+      "canopyChange10y": 6.9,
+      "treeHa": 16.8,
+      "ndviVegBaselinePct": 17.5,
+      "ndviVegLatestPct": 24.5
+    },
+    "bengaluru:w167": {
+      "canopyPct": 20.1,
+      "canopyChange10y": 11.9,
+      "treeHa": 13.9,
+      "ndviVegBaselinePct": 17.5,
+      "ndviVegLatestPct": 29.3
+    },
+    "bengaluru:w218": {
+      "canopyPct": 23.4,
+      "canopyChange10y": 5.7,
+      "treeHa": 203.9,
+      "ndviVegBaselinePct": 42.6,
+      "ndviVegLatestPct": 48.4
+    },
+    "bengaluru:w229": {
+      "canopyPct": 29.0,
+      "canopyChange10y": 22.8,
+      "treeHa": 98.1,
+      "ndviVegBaselinePct": 27.2,
+      "ndviVegLatestPct": 50.0
+    },
+    "bengaluru:w228": {
+      "canopyPct": 15.3,
+      "canopyChange10y": 0.2,
+      "treeHa": 73.9,
+      "ndviVegBaselinePct": 29.4,
+      "ndviVegLatestPct": 29.6
+    },
+    "bengaluru:w71": {
+      "canopyPct": 3.0,
+      "canopyChange10y": 1.0,
+      "treeHa": 1.9,
+      "ndviVegBaselinePct": 5.1,
+      "ndviVegLatestPct": 6.1
+    },
+    "bengaluru:w239": {
+      "canopyPct": 22.7,
+      "canopyChange10y": 5.1,
+      "treeHa": 104.8,
+      "ndviVegBaselinePct": 31.3,
+      "ndviVegLatestPct": 36.4
+    },
+    "bengaluru:w169": {
+      "canopyPct": 1.7,
+      "canopyChange10y": 3.4,
+      "treeHa": 0.8,
+      "ndviVegBaselinePct": 4.6,
+      "ndviVegLatestPct": 8.0
+    },
+    "bengaluru:w241": {
+      "canopyPct": 5.6,
+      "canopyChange10y": -7.9,
+      "treeHa": 6.3,
+      "ndviVegBaselinePct": 21.3,
+      "ndviVegLatestPct": 13.3
+    },
+    "bengaluru:w179": {
+      "canopyPct": 11.2,
+      "canopyChange10y": 6.7,
+      "treeHa": 13.5,
+      "ndviVegBaselinePct": 13.2,
+      "ndviVegLatestPct": 19.9
+    },
+    "bengaluru:w178": {
+      "canopyPct": 29.9,
+      "canopyChange10y": 11.0,
+      "treeHa": 68.1,
+      "ndviVegBaselinePct": 29.1,
+      "ndviVegLatestPct": 40.1
+    },
+    "bengaluru:w222": {
+      "canopyPct": 12.5,
+      "canopyChange10y": 5.7,
+      "treeHa": 22.7,
+      "ndviVegBaselinePct": 20.8,
+      "ndviVegLatestPct": 26.5
+    },
+    "bengaluru:w161": {
+      "canopyPct": 11.4,
+      "canopyChange10y": 10.0,
+      "treeHa": 16.2,
+      "ndviVegBaselinePct": 11.5,
+      "ndviVegLatestPct": 21.5
+    },
+    "bengaluru:w160": {
+      "canopyPct": 0.6,
+      "canopyChange10y": 1.5,
+      "treeHa": 0.3,
+      "ndviVegBaselinePct": 1.2,
+      "ndviVegLatestPct": 2.7
+    },
+    "bengaluru:w39": {
+      "canopyPct": 51.7,
+      "canopyChange10y": 5.7,
+      "treeHa": 117.1,
+      "ndviVegBaselinePct": 51.4,
+      "ndviVegLatestPct": 57.1
+    },
+    "bengaluru:w168": {
+      "canopyPct": 15.9,
+      "canopyChange10y": 4.3,
+      "treeHa": 8.0,
+      "ndviVegBaselinePct": 16.3,
+      "ndviVegLatestPct": 20.6
+    },
+    "bengaluru:w220": {
+      "canopyPct": 4.8,
+      "canopyChange10y": 6.2,
+      "treeHa": 4.8,
+      "ndviVegBaselinePct": 6.0,
+      "ndviVegLatestPct": 12.1
+    },
+    "bengaluru:w38": {
+      "canopyPct": 22.8,
+      "canopyChange10y": 1.5,
+      "treeHa": 31.9,
+      "ndviVegBaselinePct": 25.6,
+      "ndviVegLatestPct": 27.2
+    },
+    "bengaluru:w166": {
+      "canopyPct": 9.0,
+      "canopyChange10y": 9.7,
+      "treeHa": 3.9,
+      "ndviVegBaselinePct": 8.1,
+      "ndviVegLatestPct": 17.8
+    },
+    "bengaluru:w236": {
+      "canopyPct": 4.7,
+      "canopyChange10y": 3.4,
+      "treeHa": 8.6,
+      "ndviVegBaselinePct": 9.9,
+      "ndviVegLatestPct": 13.3
+    },
+    "bengaluru:w157": {
+      "canopyPct": 5.7,
+      "canopyChange10y": 5.5,
+      "treeHa": 3.3,
+      "ndviVegBaselinePct": 5.5,
+      "ndviVegLatestPct": 11.0
+    },
+    "bengaluru:w231": {
+      "canopyPct": 3.2,
+      "canopyChange10y": -3.7,
+      "treeHa": 3.4,
+      "ndviVegBaselinePct": 11.0,
+      "ndviVegLatestPct": 7.3
+    },
+    "bengaluru:w221": {
+      "canopyPct": 18.0,
+      "canopyChange10y": 9.3,
+      "treeHa": 81.0,
+      "ndviVegBaselinePct": 31.9,
+      "ndviVegLatestPct": 41.2
+    },
+    "bengaluru:w238": {
+      "canopyPct": 9.4,
+      "canopyChange10y": 3.0,
+      "treeHa": 21.7,
+      "ndviVegBaselinePct": 18.1,
+      "ndviVegLatestPct": 21.1
+    },
+    "bengaluru:w242": {
+      "canopyPct": 3.3,
+      "canopyChange10y": 4.2,
+      "treeHa": 2.5,
+      "ndviVegBaselinePct": 5.4,
+      "ndviVegLatestPct": 9.6
+    },
+    "bengaluru:w223": {
+      "canopyPct": 11.5,
+      "canopyChange10y": -0.9,
+      "treeHa": 33.7,
+      "ndviVegBaselinePct": 25.1,
+      "ndviVegLatestPct": 24.2
+    },
+    "bengaluru:w230": {
+      "canopyPct": 12.3,
+      "canopyChange10y": 15.2,
+      "treeHa": 41.8,
+      "ndviVegBaselinePct": 7.2,
+      "ndviVegLatestPct": 22.3
+    },
+    "bengaluru:w205": {
+      "canopyPct": 17.5,
+      "canopyChange10y": 6.6,
+      "treeHa": 21.5,
+      "ndviVegBaselinePct": 22.1,
+      "ndviVegLatestPct": 28.6
+    },
+    "bengaluru:w225": {
+      "canopyPct": 22.5,
+      "canopyChange10y": -7.1,
+      "treeHa": 107.0,
+      "ndviVegBaselinePct": 39.4,
+      "ndviVegLatestPct": 32.2
+    },
+    "bengaluru:w201": {
+      "canopyPct": 10.3,
+      "canopyChange10y": 10.4,
+      "treeHa": 12.9,
+      "ndviVegBaselinePct": 12.7,
+      "ndviVegLatestPct": 23.1
+    },
+    "bengaluru:w204": {
+      "canopyPct": 12.4,
+      "canopyChange10y": 6.4,
+      "treeHa": 12.8,
+      "ndviVegBaselinePct": 15.6,
+      "ndviVegLatestPct": 22.0
+    },
+    "bengaluru:w156": {
+      "canopyPct": 1.9,
+      "canopyChange10y": 1.7,
+      "treeHa": 0.7,
+      "ndviVegBaselinePct": 1.7,
+      "ndviVegLatestPct": 3.4
+    },
+    "bengaluru:w187": {
+      "canopyPct": 28.1,
+      "canopyChange10y": 26.5,
+      "treeHa": 57.6,
+      "ndviVegBaselinePct": 12.4,
+      "ndviVegLatestPct": 38.9
+    },
+    "bengaluru:w98": {
+      "canopyPct": 8.8,
+      "canopyChange10y": 0.6,
+      "treeHa": 14.5,
+      "ndviVegBaselinePct": 14.1,
+      "ndviVegLatestPct": 14.8
+    },
+    "bengaluru:w185": {
+      "canopyPct": 2.6,
+      "canopyChange10y": 4.9,
+      "treeHa": 2.8,
+      "ndviVegBaselinePct": 2.7,
+      "ndviVegLatestPct": 7.5
+    },
+    "bengaluru:w99": {
+      "canopyPct": 6.5,
+      "canopyChange10y": 9.2,
+      "treeHa": 13.5,
+      "ndviVegBaselinePct": 11.7,
+      "ndviVegLatestPct": 20.9
+    },
+    "bengaluru:w74": {
+      "canopyPct": 35.7,
+      "canopyChange10y": 5.8,
+      "treeHa": 74.3,
+      "ndviVegBaselinePct": 37.9,
+      "ndviVegLatestPct": 43.7
+    },
+    "bengaluru:w176": {
+      "canopyPct": 30.0,
+      "canopyChange10y": 13.5,
+      "treeHa": 44.8,
+      "ndviVegBaselinePct": 26.8,
+      "ndviVegLatestPct": 40.3
+    },
+    "bengaluru:w175": {
+      "canopyPct": 27.8,
+      "canopyChange10y": 7.3,
+      "treeHa": 46.3,
+      "ndviVegBaselinePct": 29.3,
+      "ndviVegLatestPct": 36.6
+    },
+    "bengaluru:w188": {
+      "canopyPct": 33.4,
+      "canopyChange10y": 8.0,
+      "treeHa": 60.3,
+      "ndviVegBaselinePct": 38.2,
+      "ndviVegLatestPct": 46.2
+    },
+    "bengaluru:w177": {
+      "canopyPct": 11.7,
+      "canopyChange10y": 5.7,
+      "treeHa": 12.6,
+      "ndviVegBaselinePct": 14.2,
+      "ndviVegLatestPct": 19.9
+    },
+    "bengaluru:w174": {
+      "canopyPct": 36.2,
+      "canopyChange10y": 6.2,
+      "treeHa": 86.0,
+      "ndviVegBaselinePct": 37.6,
+      "ndviVegLatestPct": 43.8
+    },
+    "bengaluru:w100": {
+      "canopyPct": 11.1,
+      "canopyChange10y": 8.8,
+      "treeHa": 29.5,
+      "ndviVegBaselinePct": 14.1,
+      "ndviVegLatestPct": 22.9
+    },
+    "bengaluru:w94": {
+      "canopyPct": 11.3,
+      "canopyChange10y": 1.4,
+      "treeHa": 39.7,
+      "ndviVegBaselinePct": 20.4,
+      "ndviVegLatestPct": 21.9
+    },
+    "bengaluru:w80": {
+      "canopyPct": 28.3,
+      "canopyChange10y": 4.4,
+      "treeHa": 60.8,
+      "ndviVegBaselinePct": 31.2,
+      "ndviVegLatestPct": 35.7
+    },
+    "bengaluru:w12": {
+      "canopyPct": 8.0,
+      "canopyChange10y": 7.5,
+      "treeHa": 19.5,
+      "ndviVegBaselinePct": 14.4,
+      "ndviVegLatestPct": 22.0
+    },
+    "bengaluru:w8": {
+      "canopyPct": 13.3,
+      "canopyChange10y": 5.2,
+      "treeHa": 146.1,
+      "ndviVegBaselinePct": 27.7,
+      "ndviVegLatestPct": 32.9
+    },
+    "bengaluru:w7": {
+      "canopyPct": 8.7,
+      "canopyChange10y": 7.3,
+      "treeHa": 36.3,
+      "ndviVegBaselinePct": 22.0,
+      "ndviVegLatestPct": 29.3
+    },
+    "bengaluru:w10": {
+      "canopyPct": 33.9,
+      "canopyChange10y": 4.9,
+      "treeHa": 180.8,
+      "ndviVegBaselinePct": 38.4,
+      "ndviVegLatestPct": 43.3
+    },
+    "bengaluru:w9": {
+      "canopyPct": 10.5,
+      "canopyChange10y": 2.5,
+      "treeHa": 41.4,
+      "ndviVegBaselinePct": 20.9,
+      "ndviVegLatestPct": 23.4
+    },
+    "bengaluru:w103": {
+      "canopyPct": 25.0,
+      "canopyChange10y": 18.8,
+      "treeHa": 45.8,
+      "ndviVegBaselinePct": 20.2,
+      "ndviVegLatestPct": 39.0
+    },
+    "bengaluru:w197": {
+      "canopyPct": 20.4,
+      "canopyChange10y": 10.5,
+      "treeHa": 45.3,
+      "ndviVegBaselinePct": 23.9,
+      "ndviVegLatestPct": 34.4
+    },
+    "bengaluru:w79": {
+      "canopyPct": 15.5,
+      "canopyChange10y": 2.4,
+      "treeHa": 13.0,
+      "ndviVegBaselinePct": 22.3,
+      "ndviVegLatestPct": 24.7
+    },
+    "bengaluru:w101": {
+      "canopyPct": 1.2,
+      "canopyChange10y": 2.4,
+      "treeHa": 1.0,
+      "ndviVegBaselinePct": 2.6,
+      "ndviVegLatestPct": 5.0
+    },
+    "bengaluru:w75": {
+      "canopyPct": 3.5,
+      "canopyChange10y": 1.9,
+      "treeHa": 3.2,
+      "ndviVegBaselinePct": 7.0,
+      "ndviVegLatestPct": 8.9
+    },
+    "bengaluru:w102": {
+      "canopyPct": 8.2,
+      "canopyChange10y": 5.5,
+      "treeHa": 11.3,
+      "ndviVegBaselinePct": 13.3,
+      "ndviVegLatestPct": 18.8
+    },
+    "bengaluru:w97": {
+      "canopyPct": 3.6,
+      "canopyChange10y": 4.8,
+      "treeHa": 2.2,
+      "ndviVegBaselinePct": 5.2,
+      "ndviVegLatestPct": 9.9
+    },
+    "bengaluru:w77": {
+      "canopyPct": 2.9,
+      "canopyChange10y": 3.5,
+      "treeHa": 1.2,
+      "ndviVegBaselinePct": 3.5,
+      "ndviVegLatestPct": 7.0
+    },
+    "bengaluru:w76": {
+      "canopyPct": 1.1,
+      "canopyChange10y": 4.1,
+      "treeHa": 0.6,
+      "ndviVegBaselinePct": 1.5,
+      "ndviVegLatestPct": 5.6
+    },
+    "bengaluru:w78": {
+      "canopyPct": 33.4,
+      "canopyChange10y": 7.1,
+      "treeHa": 31.8,
+      "ndviVegBaselinePct": 36.5,
+      "ndviVegLatestPct": 43.5
+    },
+    "bengaluru:w195": {
+      "canopyPct": 8.9,
+      "canopyChange10y": 11.9,
+      "treeHa": 5.7,
+      "ndviVegBaselinePct": 5.4,
+      "ndviVegLatestPct": 17.3
+    },
+    "bengaluru:w194": {
+      "canopyPct": 2.0,
+      "canopyChange10y": 2.9,
+      "treeHa": 1.4,
+      "ndviVegBaselinePct": 2.4,
+      "ndviVegLatestPct": 5.3
+    },
+    "bengaluru:w196": {
+      "canopyPct": 20.1,
+      "canopyChange10y": 10.6,
+      "treeHa": 44.7,
+      "ndviVegBaselinePct": 21.1,
+      "ndviVegLatestPct": 31.6
+    },
+    "bengaluru:w191": {
+      "canopyPct": 24.3,
+      "canopyChange10y": 10.5,
+      "treeHa": 37.0,
+      "ndviVegBaselinePct": 25.8,
+      "ndviVegLatestPct": 36.2
+    },
+    "bengaluru:w189": {
+      "canopyPct": 16.6,
+      "canopyChange10y": 7.1,
+      "treeHa": 25.0,
+      "ndviVegBaselinePct": 14.5,
+      "ndviVegLatestPct": 21.6
+    },
+    "bengaluru:w173": {
+      "canopyPct": 12.4,
+      "canopyChange10y": 3.6,
+      "treeHa": 18.1,
+      "ndviVegBaselinePct": 17.8,
+      "ndviVegLatestPct": 21.4
+    },
+    "bengaluru:w186": {
+      "canopyPct": 24.2,
+      "canopyChange10y": 15.1,
+      "treeHa": 77.5,
+      "ndviVegBaselinePct": 23.1,
+      "ndviVegLatestPct": 38.2
+    },
+    "bengaluru:w6": {
+      "canopyPct": 18.0,
+      "canopyChange10y": 0.3,
+      "treeHa": 290.4,
+      "ndviVegBaselinePct": 38.4,
+      "ndviVegLatestPct": 38.8
+    },
+    "bengaluru:w170": {
+      "canopyPct": 9.8,
+      "canopyChange10y": 4.6,
+      "treeHa": 6.6,
+      "ndviVegBaselinePct": 11.1,
+      "ndviVegLatestPct": 15.7
+    },
+    "bengaluru:w165": {
+      "canopyPct": 10.3,
+      "canopyChange10y": 7.3,
+      "treeHa": 15.5,
+      "ndviVegBaselinePct": 11.2,
+      "ndviVegLatestPct": 18.5
+    },
+    "bengaluru:w96": {
+      "canopyPct": 6.2,
+      "canopyChange10y": 2.5,
+      "treeHa": 8.1,
+      "ndviVegBaselinePct": 14.0,
+      "ndviVegLatestPct": 16.5
+    },
+    "bengaluru:w110": {
+      "canopyPct": 21.5,
+      "canopyChange10y": 5.1,
+      "treeHa": 233.1,
+      "ndviVegBaselinePct": 31.3,
+      "ndviVegLatestPct": 36.4
+    },
+    "bengaluru:w30": {
+      "canopyPct": 15.9,
+      "canopyChange10y": 4.4,
+      "treeHa": 45.4,
+      "ndviVegBaselinePct": 23.7,
+      "ndviVegLatestPct": 28.0
+    },
+    "bengaluru:w28": {
+      "canopyPct": 11.9,
+      "canopyChange10y": 1.1,
+      "treeHa": 97.5,
+      "ndviVegBaselinePct": 28.6,
+      "ndviVegLatestPct": 29.8
+    },
+    "bengaluru:w219": {
+      "canopyPct": 13.3,
+      "canopyChange10y": 4.8,
+      "treeHa": 46.1,
+      "ndviVegBaselinePct": 23.9,
+      "ndviVegLatestPct": 28.7
+    },
+    "bengaluru:w232": {
+      "canopyPct": 8.8,
+      "canopyChange10y": 6.1,
+      "treeHa": 28.5,
+      "ndviVegBaselinePct": 9.7,
+      "ndviVegLatestPct": 15.8
+    },
+    "bengaluru:w116": {
+      "canopyPct": 24.3,
+      "canopyChange10y": 13.9,
+      "treeHa": 295.0,
+      "ndviVegBaselinePct": 24.6,
+      "ndviVegLatestPct": 38.5
+    },
+    "bengaluru:w159": {
+      "canopyPct": 13.1,
+      "canopyChange10y": 6.9,
+      "treeHa": 15.3,
+      "ndviVegBaselinePct": 15.5,
+      "ndviVegLatestPct": 22.4
+    },
+    "bengaluru:w158": {
+      "canopyPct": 4.3,
+      "canopyChange10y": 4.4,
+      "treeHa": 2.9,
+      "ndviVegBaselinePct": 5.9,
+      "ndviVegLatestPct": 10.3
+    },
+    "bengaluru:w164": {
+      "canopyPct": 3.7,
+      "canopyChange10y": 3.4,
+      "treeHa": 4.1,
+      "ndviVegBaselinePct": 9.8,
+      "ndviVegLatestPct": 13.2
+    },
+    "bengaluru:w162": {
+      "canopyPct": 9.5,
+      "canopyChange10y": 7.8,
+      "treeHa": 11.0,
+      "ndviVegBaselinePct": 11.5,
+      "ndviVegLatestPct": 19.3
+    },
+    "bengaluru:w163": {
+      "canopyPct": 10.2,
+      "canopyChange10y": 9.0,
+      "treeHa": 15.5,
+      "ndviVegBaselinePct": 11.7,
+      "ndviVegLatestPct": 20.7
+    },
+    "bengaluru:w172": {
+      "canopyPct": 8.1,
+      "canopyChange10y": 3.5,
+      "treeHa": 10.9,
+      "ndviVegBaselinePct": 8.7,
+      "ndviVegLatestPct": 12.1
+    },
+    "bengaluru:w171": {
+      "canopyPct": 7.7,
+      "canopyChange10y": 3.8,
+      "treeHa": 8.5,
+      "ndviVegBaselinePct": 8.4,
+      "ndviVegLatestPct": 12.2
+    },
+    "bengaluru:w180": {
+      "canopyPct": 46.0,
+      "canopyChange10y": 19.6,
+      "treeHa": 470.7,
+      "ndviVegBaselinePct": 55.4,
+      "ndviVegLatestPct": 75.0
+    },
+    "bengaluru:w109": {
+      "canopyPct": 12.5,
+      "canopyChange10y": 0.9,
+      "treeHa": 29.4,
+      "ndviVegBaselinePct": 16.4,
+      "ndviVegLatestPct": 17.3
+    },
+    "bengaluru:w108": {
+      "canopyPct": 20.2,
+      "canopyChange10y": 5.4,
+      "treeHa": 119.2,
+      "ndviVegBaselinePct": 28.8,
+      "ndviVegLatestPct": 34.2
+    },
+    "bengaluru:w104": {
+      "canopyPct": 19.1,
+      "canopyChange10y": 12.7,
+      "treeHa": 102.5,
+      "ndviVegBaselinePct": 26.5,
+      "ndviVegLatestPct": 39.2
+    },
+    "bengaluru:w105": {
+      "canopyPct": 25.5,
+      "canopyChange10y": 8.8,
+      "treeHa": 221.0,
+      "ndviVegBaselinePct": 28.6,
+      "ndviVegLatestPct": 37.4
+    },
+    "bengaluru:w235": {
+      "canopyPct": 3.4,
+      "canopyChange10y": -0.0,
+      "treeHa": 3.2,
+      "ndviVegBaselinePct": 6.5,
+      "ndviVegLatestPct": 6.5
+    },
+    "bengaluru:w234": {
+      "canopyPct": 2.1,
+      "canopyChange10y": 4.4,
+      "treeHa": 1.4,
+      "ndviVegBaselinePct": 1.1,
+      "ndviVegLatestPct": 5.5
+    },
+    "bengaluru:w233": {
+      "canopyPct": 11.1,
+      "canopyChange10y": 8.8,
+      "treeHa": 32.5,
+      "ndviVegBaselinePct": 11.7,
+      "ndviVegLatestPct": 20.5
+    },
+    "bengaluru:w237": {
+      "canopyPct": 30.2,
+      "canopyChange10y": 6.8,
+      "treeHa": 73.5,
+      "ndviVegBaselinePct": 37.7,
+      "ndviVegLatestPct": 44.5
+    },
+    "bengaluru:w240": {
+      "canopyPct": 25.0,
+      "canopyChange10y": 1.7,
+      "treeHa": 61.7,
+      "ndviVegBaselinePct": 31.1,
+      "ndviVegLatestPct": 32.8
+    },
+    "bengaluru:w209": {
+      "canopyPct": 5.0,
+      "canopyChange10y": 2.0,
+      "treeHa": 4.5,
+      "ndviVegBaselinePct": 9.7,
+      "ndviVegLatestPct": 11.7
+    },
+    "bengaluru:w207": {
+      "canopyPct": 4.4,
+      "canopyChange10y": 5.4,
+      "treeHa": 3.5,
+      "ndviVegBaselinePct": 5.3,
+      "ndviVegLatestPct": 10.7
+    },
+    "bengaluru:w208": {
+      "canopyPct": 6.0,
+      "canopyChange10y": 5.1,
+      "treeHa": 4.5,
+      "ndviVegBaselinePct": 8.2,
+      "ndviVegLatestPct": 13.4
+    },
+    "bengaluru:w95": {
+      "canopyPct": 3.7,
+      "canopyChange10y": -1.2,
+      "treeHa": 3.6,
+      "ndviVegBaselinePct": 6.3,
+      "ndviVegLatestPct": 5.1
+    },
+    "bengaluru:w16": {
+      "canopyPct": 16.3,
+      "canopyChange10y": -9.5,
+      "treeHa": 71.4,
+      "ndviVegBaselinePct": 33.4,
+      "ndviVegLatestPct": 23.9
+    },
+    "bengaluru:w126": {
+      "canopyPct": 12.9,
+      "canopyChange10y": 7.8,
+      "treeHa": 12.7,
+      "ndviVegBaselinePct": 14.8,
+      "ndviVegLatestPct": 22.6
+    },
+    "bengaluru:w127": {
+      "canopyPct": 34.6,
+      "canopyChange10y": 3.9,
+      "treeHa": 46.2,
+      "ndviVegBaselinePct": 35.7,
+      "ndviVegLatestPct": 39.6
+    },
+    "bengaluru:w128": {
+      "canopyPct": 30.6,
+      "canopyChange10y": 5.0,
+      "treeHa": 132.6,
+      "ndviVegBaselinePct": 39.9,
+      "ndviVegLatestPct": 44.9
+    },
+    "bengaluru:w190": {
+      "canopyPct": 14.4,
+      "canopyChange10y": 11.1,
+      "treeHa": 14.8,
+      "ndviVegBaselinePct": 10.1,
+      "ndviVegLatestPct": 21.2
+    },
+    "bengaluru:w192": {
+      "canopyPct": 10.8,
+      "canopyChange10y": 5.5,
+      "treeHa": 15.7,
+      "ndviVegBaselinePct": 14.7,
+      "ndviVegLatestPct": 20.2
+    },
+    "bengaluru:w193": {
+      "canopyPct": 9.7,
+      "canopyChange10y": 5.8,
+      "treeHa": 13.3,
+      "ndviVegBaselinePct": 13.9,
+      "ndviVegLatestPct": 19.7
+    },
+    "bengaluru:w66": {
+      "canopyPct": 19.6,
+      "canopyChange10y": 9.7,
+      "treeHa": 38.5,
+      "ndviVegBaselinePct": 21.8,
+      "ndviVegLatestPct": 31.6
+    },
+    "bengaluru:w67": {
+      "canopyPct": 30.6,
+      "canopyChange10y": 13.1,
+      "treeHa": 94.3,
+      "ndviVegBaselinePct": 34.0,
+      "ndviVegLatestPct": 47.0
+    },
+    "bengaluru:w68": {
+      "canopyPct": 3.4,
+      "canopyChange10y": 3.9,
+      "treeHa": 3.5,
+      "ndviVegBaselinePct": 4.8,
+      "ndviVegLatestPct": 8.7
+    },
+    "bengaluru:w70": {
+      "canopyPct": 11.1,
+      "canopyChange10y": 4.5,
+      "treeHa": 14.6,
+      "ndviVegBaselinePct": 16.2,
+      "ndviVegLatestPct": 20.6
+    },
+    "bengaluru:w72": {
+      "canopyPct": 3.5,
+      "canopyChange10y": 6.2,
+      "treeHa": 3.1,
+      "ndviVegBaselinePct": 6.2,
+      "ndviVegLatestPct": 12.5
+    },
+    "bengaluru:w73": {
+      "canopyPct": 38.7,
+      "canopyChange10y": 6.0,
+      "treeHa": 59.8,
+      "ndviVegBaselinePct": 38.6,
+      "ndviVegLatestPct": 44.6
+    },
+    "bengaluru:w69": {
+      "canopyPct": 0.7,
+      "canopyChange10y": 2.6,
+      "treeHa": 0.6,
+      "ndviVegBaselinePct": 2.8,
+      "ndviVegLatestPct": 5.4
+    },
+    "bengaluru:w15": {
+      "canopyPct": 48.3,
+      "canopyChange10y": 1.3,
+      "treeHa": 354.6,
+      "ndviVegBaselinePct": 59.4,
+      "ndviVegLatestPct": 60.6
+    },
+    "bengaluru:w13": {
+      "canopyPct": 43.3,
+      "canopyChange10y": 3.1,
+      "treeHa": 194.7,
+      "ndviVegBaselinePct": 46.6,
+      "ndviVegLatestPct": 49.7
+    },
+    "bengaluru:w11": {
+      "canopyPct": 30.3,
+      "canopyChange10y": 11.0,
+      "treeHa": 296.4,
+      "ndviVegBaselinePct": 42.7,
+      "ndviVegLatestPct": 53.7
+    },
+    "bengaluru:w14": {
+      "canopyPct": 11.9,
+      "canopyChange10y": 0.2,
+      "treeHa": 26.4,
+      "ndviVegBaselinePct": 23.2,
+      "ndviVegLatestPct": 23.4
+    },
+    "bengaluru:w18": {
+      "canopyPct": 10.9,
+      "canopyChange10y": 4.7,
+      "treeHa": 21.4,
+      "ndviVegBaselinePct": 18.3,
+      "ndviVegLatestPct": 23.0
+    },
+    "bengaluru:w111": {
+      "canopyPct": 21.5,
+      "canopyChange10y": -0.2,
+      "treeHa": 143.6,
+      "ndviVegBaselinePct": 35.6,
+      "ndviVegLatestPct": 35.4
+    },
+    "bengaluru:w112": {
+      "canopyPct": 18.8,
+      "canopyChange10y": 5.9,
+      "treeHa": 420.1,
+      "ndviVegBaselinePct": 40.3,
+      "ndviVegLatestPct": 46.2
+    },
+    "bengaluru:w113": {
+      "canopyPct": 9.9,
+      "canopyChange10y": 6.5,
+      "treeHa": 92.6,
+      "ndviVegBaselinePct": 25.8,
+      "ndviVegLatestPct": 32.3
+    },
+    "bengaluru:w199": {
+      "canopyPct": 11.3,
+      "canopyChange10y": 8.3,
+      "treeHa": 16.9,
+      "ndviVegBaselinePct": 15.4,
+      "ndviVegLatestPct": 23.7
+    },
+    "bengaluru:w198": {
+      "canopyPct": 10.7,
+      "canopyChange10y": 7.3,
+      "treeHa": 21.2,
+      "ndviVegBaselinePct": 16.4,
+      "ndviVegLatestPct": 23.7
+    },
+    "bengaluru:w81": {
+      "canopyPct": 18.0,
+      "canopyChange10y": 4.2,
+      "treeHa": 204.5,
+      "ndviVegBaselinePct": 35.7,
+      "ndviVegLatestPct": 39.9
+    },
+    "bengaluru:w82": {
+      "canopyPct": 8.6,
+      "canopyChange10y": 6.7,
+      "treeHa": 23.0,
+      "ndviVegBaselinePct": 12.1,
+      "ndviVegLatestPct": 18.7
+    },
+    "bengaluru:w83": {
+      "canopyPct": 8.3,
+      "canopyChange10y": -2.5,
+      "treeHa": 66.3,
+      "ndviVegBaselinePct": 25.8,
+      "ndviVegLatestPct": 23.3
+    },
+    "bengaluru:w87": {
+      "canopyPct": 8.9,
+      "canopyChange10y": -3.0,
+      "treeHa": 28.9,
+      "ndviVegBaselinePct": 21.4,
+      "ndviVegLatestPct": 18.4
+    },
+    "bengaluru:w84": {
+      "canopyPct": 8.9,
+      "canopyChange10y": 2.0,
+      "treeHa": 17.7,
+      "ndviVegBaselinePct": 11.8,
+      "ndviVegLatestPct": 13.8
+    },
+    "bengaluru:w85": {
+      "canopyPct": 11.9,
+      "canopyChange10y": 2.8,
+      "treeHa": 18.0,
+      "ndviVegBaselinePct": 11.6,
+      "ndviVegLatestPct": 14.4
+    },
+    "bengaluru:w86": {
+      "canopyPct": 35.3,
+      "canopyChange10y": 5.0,
+      "treeHa": 152.8,
+      "ndviVegBaselinePct": 36.1,
+      "ndviVegLatestPct": 41.1
+    },
+    "bengaluru:w88": {
+      "canopyPct": 8.2,
+      "canopyChange10y": 0.7,
+      "treeHa": 39.6,
+      "ndviVegBaselinePct": 21.4,
+      "ndviVegLatestPct": 22.1
+    },
+    "bengaluru:w89": {
+      "canopyPct": 29.8,
+      "canopyChange10y": 7.3,
+      "treeHa": 84.0,
+      "ndviVegBaselinePct": 29.5,
+      "ndviVegLatestPct": 36.8
+    },
+    "bengaluru:w91": {
+      "canopyPct": 6.2,
+      "canopyChange10y": 6.1,
+      "treeHa": 10.0,
+      "ndviVegBaselinePct": 11.0,
+      "ndviVegLatestPct": 17.1
+    },
+    "bengaluru:w90": {
+      "canopyPct": 16.2,
+      "canopyChange10y": 1.8,
+      "treeHa": 58.0,
+      "ndviVegBaselinePct": 26.7,
+      "ndviVegLatestPct": 28.5
+    },
+    "bengaluru:w92": {
+      "canopyPct": 18.8,
+      "canopyChange10y": 3.7,
+      "treeHa": 38.2,
+      "ndviVegBaselinePct": 31.2,
+      "ndviVegLatestPct": 34.9
+    },
+    "bengaluru:w227": {
+      "canopyPct": 17.9,
+      "canopyChange10y": 6.5,
+      "treeHa": 124.8,
+      "ndviVegBaselinePct": 31.1,
+      "ndviVegLatestPct": 37.6
+    },
+    "bengaluru:w226": {
+      "canopyPct": 24.5,
+      "canopyChange10y": 3.1,
+      "treeHa": 252.8,
+      "ndviVegBaselinePct": 40.1,
+      "ndviVegLatestPct": 43.2
+    },
+    "bengaluru:w217": {
+      "canopyPct": 5.2,
+      "canopyChange10y": 4.3,
+      "treeHa": 6.7,
+      "ndviVegBaselinePct": 8.0,
+      "ndviVegLatestPct": 12.3
+    },
+    "bengaluru:w206": {
+      "canopyPct": 10.2,
+      "canopyChange10y": 8.9,
+      "treeHa": 13.3,
+      "ndviVegBaselinePct": 12.4,
+      "ndviVegLatestPct": 21.3
+    },
+    "bengaluru:w202": {
+      "canopyPct": 11.9,
+      "canopyChange10y": 12.3,
+      "treeHa": 19.4,
+      "ndviVegBaselinePct": 13.0,
+      "ndviVegLatestPct": 25.3
+    },
+    "bengaluru:w203": {
+      "canopyPct": 15.2,
+      "canopyChange10y": 2.9,
+      "treeHa": 8.9,
+      "ndviVegBaselinePct": 15.1,
+      "ndviVegLatestPct": 18.0
+    },
+    "bengaluru:w146": {
+      "canopyPct": 10.3,
+      "canopyChange10y": 11.2,
+      "treeHa": 13.8,
+      "ndviVegBaselinePct": 11.5,
+      "ndviVegLatestPct": 22.7
+    },
+    "bengaluru:w147": {
+      "canopyPct": 5.2,
+      "canopyChange10y": 5.5,
+      "treeHa": 3.5,
+      "ndviVegBaselinePct": 9.3,
+      "ndviVegLatestPct": 14.8
+    },
+    "bengaluru:w149": {
+      "canopyPct": 6.9,
+      "canopyChange10y": 7.3,
+      "treeHa": 7.6,
+      "ndviVegBaselinePct": 12.5,
+      "ndviVegLatestPct": 19.8
+    },
+    "bengaluru:w148": {
+      "canopyPct": 6.9,
+      "canopyChange10y": 8.7,
+      "treeHa": 5.7,
+      "ndviVegBaselinePct": 8.2,
+      "ndviVegLatestPct": 16.8
+    },
+    "bengaluru:w150": {
+      "canopyPct": 3.7,
+      "canopyChange10y": 6.9,
+      "treeHa": 3.0,
+      "ndviVegBaselinePct": 3.9,
+      "ndviVegLatestPct": 10.8
+    },
+    "bengaluru:w151": {
+      "canopyPct": 4.9,
+      "canopyChange10y": 10.1,
+      "treeHa": 3.9,
+      "ndviVegBaselinePct": 5.2,
+      "ndviVegLatestPct": 15.2
+    },
+    "bengaluru:w152": {
+      "canopyPct": 1.4,
+      "canopyChange10y": 3.1,
+      "treeHa": 0.9,
+      "ndviVegBaselinePct": 2.1,
+      "ndviVegLatestPct": 5.2
+    },
+    "bengaluru:w153": {
+      "canopyPct": 24.2,
+      "canopyChange10y": 7.2,
+      "treeHa": 34.5,
+      "ndviVegBaselinePct": 25.5,
+      "ndviVegLatestPct": 32.8
+    },
+    "bengaluru:w154": {
+      "canopyPct": 21.1,
+      "canopyChange10y": 1.3,
+      "treeHa": 33.1,
+      "ndviVegBaselinePct": 38.8,
+      "ndviVegLatestPct": 40.1
+    },
+    "bengaluru:w155": {
+      "canopyPct": 14.1,
+      "canopyChange10y": 4.3,
+      "treeHa": 15.5,
+      "ndviVegBaselinePct": 16.5,
+      "ndviVegLatestPct": 20.9
+    },
+    "bengaluru:w19": {
+      "canopyPct": 7.0,
+      "canopyChange10y": 1.9,
+      "treeHa": 11.3,
+      "ndviVegBaselinePct": 14.7,
+      "ndviVegLatestPct": 16.6
+    },
+    "bengaluru:w35": {
+      "canopyPct": 25.8,
+      "canopyChange10y": 5.2,
+      "treeHa": 843.4,
+      "ndviVegBaselinePct": 54.4,
+      "ndviVegLatestPct": 59.6
+    },
+    "bengaluru:w182": {
+      "canopyPct": 22.2,
+      "canopyChange10y": 6.3,
+      "treeHa": 27.5,
+      "ndviVegBaselinePct": 25.5,
+      "ndviVegLatestPct": 31.8
+    },
+    "bengaluru:w183": {
+      "canopyPct": 36.0,
+      "canopyChange10y": 11.5,
+      "treeHa": 67.8,
+      "ndviVegBaselinePct": 33.2,
+      "ndviVegLatestPct": 44.7
+    },
+    "bengaluru:w184": {
+      "canopyPct": 14.5,
+      "canopyChange10y": 10.8,
+      "treeHa": 9.3,
+      "ndviVegBaselinePct": 15.9,
+      "ndviVegLatestPct": 26.7
+    },
+    "bengaluru:w29": {
+      "canopyPct": 9.3,
+      "canopyChange10y": -0.1,
+      "treeHa": 46.0,
+      "ndviVegBaselinePct": 19.4,
+      "ndviVegLatestPct": 19.3
+    }
+  }
+}
